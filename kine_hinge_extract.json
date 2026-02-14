@@ -1,0 +1,586 @@
+[
+  {
+    "ident": "Pprd00000005_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.1",
+    "part_ref_name": "prd00000005_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": 1,
+    "axis_index": null,
+    "axis_local_unit_guess": null,
+    "pivot_mm_prefer_track": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "origin_mm_prefer_track": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "pivot_m_prefer_track": [
+      0.0,
+      0.0,
+      0.03
+    ],
+    "origin_m_prefer_track": [
+      0.0,
+      0.0,
+      0.03
+    ],
+    "neutral_origin_mm": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "neutral_pivot_mm": [
+      23.9585,
+      13.47787,
+      583.204
+    ],
+    "track_origin_mm": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "track_pivot_mm": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "neutral_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "track_vy": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "ident": "Pprd00000007_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.2",
+    "part_ref_name": "prd00000007_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": 1,
+    "axis_index": 1,
+    "axis_local_unit_guess": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "pivot_mm_prefer_track": [
+      350.0,
+      0.0,
+      705.0001
+    ],
+    "origin_mm_prefer_track": [
+      350.0,
+      0.0,
+      705.0001
+    ],
+    "pivot_m_prefer_track": [
+      0.35,
+      0.0,
+      0.7050001
+    ],
+    "origin_m_prefer_track": [
+      0.35,
+      0.0,
+      0.7050001
+    ],
+    "neutral_origin_mm": [
+      350.0,
+      0.0,
+      705.0001
+    ],
+    "neutral_pivot_mm": [
+      351.3438,
+      -211.621,
+      1261.993
+    ],
+    "track_origin_mm": [
+      350.0,
+      0.0,
+      705.0001
+    ],
+    "track_pivot_mm": [
+      350.0,
+      0.0,
+      705.0001
+    ],
+    "neutral_vx": [
+      -4.371139e-08,
+      0.0,
+      1.0
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": [
+      -4.371139e-08,
+      0.0,
+      1.0
+    ],
+    "track_vy": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "ident": "Pprd00000011_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.3",
+    "part_ref_name": "prd00000011_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": 1,
+    "axis_index": 1,
+    "axis_local_unit_guess": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "pivot_mm_prefer_track": [
+      349.9999,
+      0.0,
+      1855.0
+    ],
+    "origin_mm_prefer_track": [
+      349.9999,
+      0.0,
+      1855.0
+    ],
+    "pivot_m_prefer_track": [
+      0.34999990000000003,
+      0.0,
+      1.855
+    ],
+    "origin_m_prefer_track": [
+      0.34999990000000003,
+      0.0,
+      1.855
+    ],
+    "neutral_origin_mm": [
+      349.9999,
+      0.0,
+      1855.0
+    ],
+    "neutral_pivot_mm": [
+      503.4998,
+      72.9999,
+      1820.203
+    ],
+    "track_origin_mm": [
+      349.9999,
+      0.0,
+      1855.0
+    ],
+    "track_pivot_mm": [
+      349.9999,
+      0.0,
+      1855.0
+    ],
+    "neutral_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "track_vy": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "ident": "Pprd00000013_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.4",
+    "part_ref_name": "prd00000013_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": 1,
+    "axis_index": 0,
+    "axis_local_unit_guess": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "pivot_mm_prefer_track": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "origin_mm_prefer_track": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "pivot_m_prefer_track": [
+      1.35,
+      0.0,
+      1.814
+    ],
+    "origin_m_prefer_track": [
+      1.35,
+      0.0,
+      1.814
+    ],
+    "neutral_origin_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "neutral_pivot_mm": [
+      1255.815,
+      4.196167e-05,
+      1814.0
+    ],
+    "track_origin_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "track_pivot_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "neutral_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "track_vy": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "ident": "Pprd00000015_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.5",
+    "part_ref_name": "prd00000015_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": 1,
+    "axis_index": 1,
+    "axis_local_unit_guess": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "pivot_mm_prefer_track": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "origin_mm_prefer_track": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "pivot_m_prefer_track": [
+      1.35,
+      0.0,
+      1.814
+    ],
+    "origin_m_prefer_track": [
+      1.35,
+      0.0,
+      1.814
+    ],
+    "neutral_origin_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "neutral_pivot_mm": [
+      1396.445,
+      23.77647,
+      1814.0
+    ],
+    "track_origin_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "track_pivot_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "neutral_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "track_vy": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "ident": "Pprd00000017_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.6",
+    "part_ref_name": "prd00000017_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": 1,
+    "axis_index": 0,
+    "axis_local_unit_guess": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "pivot_mm_prefer_track": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "origin_mm_prefer_track": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "pivot_m_prefer_track": [
+      1.35,
+      0.0,
+      1.814
+    ],
+    "origin_m_prefer_track": [
+      1.35,
+      0.0,
+      1.814
+    ],
+    "neutral_origin_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "neutral_pivot_mm": [
+      1572.55,
+      0.0,
+      1814.0
+    ],
+    "track_origin_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "track_pivot_mm": [
+      1350.0,
+      0.0,
+      1814.0
+    ],
+    "neutral_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "track_vy": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "ident": "Pprd00000003_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.0",
+    "part_ref_name": "prd00000003_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": null,
+    "axis_index": null,
+    "axis_local_unit_guess": null,
+    "pivot_mm_prefer_track": [
+      -63.10501,
+      0.0,
+      190.8557
+    ],
+    "origin_mm_prefer_track": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "pivot_m_prefer_track": [
+      -0.06310501,
+      0.0,
+      0.19085570000000002
+    ],
+    "origin_m_prefer_track": [
+      0.0,
+      0.0,
+      0.03
+    ],
+    "neutral_origin_mm": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "neutral_pivot_mm": [
+      -63.10501,
+      0.0,
+      190.8557
+    ],
+    "track_origin_mm": null,
+    "track_pivot_mm": null,
+    "neutral_vx": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": null,
+    "track_vy": null
+  },
+  {
+    "ident": "Pprd00000019_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.c",
+    "part_ref_name": "prd00000019_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": null,
+    "axis_index": null,
+    "axis_local_unit_guess": null,
+    "pivot_mm_prefer_track": [
+      -227.9307,
+      -242.0,
+      660.8575
+    ],
+    "origin_mm_prefer_track": [
+      -446.9557,
+      -244.0,
+      635.2754
+    ],
+    "pivot_m_prefer_track": [
+      -0.2279307,
+      -0.242,
+      0.6608575
+    ],
+    "origin_m_prefer_track": [
+      -0.44695569999999996,
+      -0.244,
+      0.6352754
+    ],
+    "neutral_origin_mm": [
+      -446.9557,
+      -244.0,
+      635.2754
+    ],
+    "neutral_pivot_mm": [
+      -227.9307,
+      -242.0,
+      660.8575
+    ],
+    "track_origin_mm": null,
+    "track_pivot_mm": null,
+    "neutral_vx": [
+      0.9932478,
+      0.0,
+      0.116012
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": null,
+    "track_vy": null
+  },
+  {
+    "ident": "Pprd00000009_oNWWNOk+++++3++-ID+HN",
+    "part_v_name": "KR300_R2500_ultra:KR300_R2500_ultra.p",
+    "part_ref_name": "prd00000009_oNWWNOk+++++3++-ID+HN",
+    "kinematic_type": null,
+    "axis_index": null,
+    "axis_local_unit_guess": null,
+    "pivot_mm_prefer_track": [
+      -65.79112,
+      -242.0001,
+      679.8021
+    ],
+    "origin_mm_prefer_track": [
+      150.0,
+      -240.0,
+      705.0001
+    ],
+    "pivot_m_prefer_track": [
+      -0.06579112000000001,
+      -0.2420001,
+      0.6798021
+    ],
+    "origin_m_prefer_track": [
+      0.15,
+      -0.24,
+      0.7050001
+    ],
+    "neutral_origin_mm": [
+      150.0,
+      -240.0,
+      705.0001
+    ],
+    "neutral_pivot_mm": [
+      -65.79112,
+      -242.0001,
+      679.8021
+    ],
+    "track_origin_mm": null,
+    "track_pivot_mm": null,
+    "neutral_vx": [
+      0.9932483,
+      0.0,
+      0.1160081
+    ],
+    "neutral_vy": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "track_vx": null,
+    "track_vy": null
+  }
+]

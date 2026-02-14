@@ -1,0 +1,128 @@
+[
+  {
+    "name": "KR300_R2500_ultra.0.1",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.03
+    ],
+    "axis_z_world": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.1.1",
+    "origin_m": [
+      0.0,
+      0.0,
+      0.03
+    ],
+    "axis_z_world": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.2.1",
+    "origin_m": [
+      0.35,
+      0.0,
+      0.705000122070313
+    ],
+    "axis_z_world": [
+      1.0,
+      0.0,
+      -4.37113882867379e-08
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.p.1",
+    "origin_m": [
+      0.15,
+      -0.24,
+      0.705000122070313
+    ],
+    "axis_z_world": [
+      0.116008078909391,
+      0.0,
+      0.9932482698840971
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.3.1",
+    "origin_m": [
+      0.349999938964844,
+      0.0,
+      1.85499963378906
+    ],
+    "axis_z_world": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.4.1",
+    "origin_m": [
+      1.35,
+      0.0,
+      1.81399963378906
+    ],
+    "axis_z_world": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.5.1",
+    "origin_m": [
+      1.35,
+      0.0,
+      1.81399963378906
+    ],
+    "axis_z_world": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.6.1",
+    "origin_m": [
+      1.35,
+      0.0,
+      1.81399963378906
+    ],
+    "axis_z_world": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  },
+  {
+    "name": "KR300_R2500_ultra.c.1",
+    "origin_m": [
+      -0.44695574951171896,
+      -0.244,
+      0.6352753906249999
+    ],
+    "axis_z_world": [
+      0.116011978547122,
+      0.0,
+      0.9932478144116771
+    ],
+    "source": "RelativeMatrix(row-major, z-axis as local hinge axis candidate)"
+  }
+]

@@ -1,0 +1,10 @@
+file,before_faces,after_faces,before_boundary,after_boundary,before_nonmanifold,after_nonmanifold,merged_verts,degenerate_removed
+KUKA-KR-300-R2500-ultra-1.stl,10791,10790,285,285,285,285,0,1
+KUKA-KR-300-R2500-ultra-2.stl,8930,8926,214,214,214,214,0,4
+KUKA-KR-300-R2500-ultra-3.stl,10624,10624,328,328,361,363,1,0
+KUKA-KR-300-R2500-ultra-4.stl,1709,1709,83,83,83,83,0,0
+KUKA-KR-300-R2500-ultra-5.stl,5163,5163,143,143,143,143,0,0
+KUKA-KR-300-R2500-ultra-6.stl,3542,3542,0,0,0,0,0,0
+KUKA-KR-300-R2500-ultra-7.stl,1686,1686,0,0,0,0,0,0
+KUKA-KR-300-R2500-ultra-8.stl,800,800,0,0,0,0,0,0
+KUKA-KR-300-R2500-ultra-base.stl,11568,11554,471,476,535,536,2,5

@@ -1,0 +1,131 @@
+<?xml version="1.0"?>
+<robot name="kuka_kr300_r2500_ultra_with_balancer">
+  <link name="base_link">
+    <visual>
+      <origin xyz="-0 -0 -0" rpy="0 -0 0"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-??.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="link1">
+    <visual>
+      <origin xyz="-0 -0 -0.675" rpy="-0 -0 -0"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="link2">
+    <visual>
+      <origin xyz="-0.675 -0.35 -1.99005105e-17" rpy="1.57079633 6.123234e-17 1.57079633"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="link3">
+    <visual>
+      <origin xyz="-1.825 -0.35 -1.99005105e-17" rpy="1.57079633 6.123234e-17 1.57079633"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-3.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="link4">
+    <visual>
+      <origin xyz="-1.784 -1.72001643e-16 -1.35" rpy="0 -1.57079633 -3.14159265"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-4.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="link5">
+    <visual>
+      <origin xyz="-1.784 -1.35 -1.99005105e-17" rpy="1.57079633 6.123234e-17 1.57079633"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-5.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="link6">
+    <visual>
+      <origin xyz="1.784 8.9337984e-17 -1.59" rpy="0 -1.57079633 -0"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-6.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="balancer_cylinder">
+    <visual>
+      <origin xyz="0.370535487 1.12830399e-18 -0.682676676" rpy="4.8473107e-35 0.115838903 3.04506324e-18"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-7.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <link name="balancer_rod">
+    <visual>
+      <origin xyz="-0.232726269 1.12830399e-18 -0.682676676" rpy="4.8473107e-35 0.115838903 3.04506324e-18"/>
+      <geometry>
+        <mesh filename="KUKA-KR-300-R2500-ultra-8.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+    </visual>
+  </link>
+  <joint name="joint1" type="revolute">
+    <parent link="base_link"/>
+    <child link="link1"/>
+    <origin xyz="0 0 0.675" rpy="0 -0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-3.22885912" upper="3.22885912" effort="10000" velocity="2.0"/>
+  </joint>
+  <joint name="joint2" type="revolute">
+    <parent link="link1"/>
+    <child link="link2"/>
+    <origin xyz="0 0.35 0" rpy="0 -1.57079633 -0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.44346095" upper="-0.0872664626" effort="10000" velocity="2.0"/>
+  </joint>
+  <joint name="joint3" type="revolute">
+    <parent link="link2"/>
+    <child link="link3"/>
+    <origin xyz="0 -1.15 -0" rpy="0 -0 -1.57079633"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.0943951" upper="2.70526034" effort="10000" velocity="2.0"/>
+  </joint>
+  <joint name="joint4" type="revolute">
+    <parent link="link3"/>
+    <child link="link4"/>
+    <origin xyz="-0.041 1 0" rpy="-1.57079633 -0 -0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-6.10865238" upper="6.10865238" effort="10000" velocity="2.0"/>
+  </joint>
+  <joint name="joint5" type="revolute">
+    <parent link="link4"/>
+    <child link="link5"/>
+    <origin xyz="0 0 -0" rpy="1.57079633 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.13802833" upper="2.13802833" effort="10000" velocity="2.0"/>
+  </joint>
+  <joint name="joint6" type="revolute">
+    <parent link="link5"/>
+    <child link="link6"/>
+    <origin xyz="0 0.24 0" rpy="1.57079633 0 3.14159265"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-6.10865238" upper="6.10865238" effort="10000" velocity="2.0"/>
+  </joint>
+  <joint name="balancer_cyl_hinge" type="revolute">
+    <parent link="base_link"/>
+    <child link="balancer_cylinder"/>
+    <origin xyz="-0.446956 0 0.635275" rpy="3.54323052e-19 -0.115838903 -3.06560842e-18"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57079633" upper="1.57079633" effort="2000" velocity="1.0"/>
+  </joint>
+  <joint name="balancer_rod_hinge" type="revolute">
+    <parent link="link2"/>
+    <child link="balancer_rod"/>
+    <origin xyz="0.03 -0.197737199 1.21079114e-17" rpy="1.57079633 5.67898002e-17 1.45495742"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57079633" upper="1.57079633" effort="2000" velocity="1.0"/>
+  </joint>
+</robot>

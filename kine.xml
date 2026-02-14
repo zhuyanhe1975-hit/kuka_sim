@@ -1,0 +1,1073 @@
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<DocumentSMG Version="7.800000" VersionSeemage="7.8.3.21071">
+<Server Type="PropertyDefinitions">
+<MetaProperties>
+<Meta Name="Meta.CGM_ApplicationStructureIdent" Type="String" DefaultLabel="CGM Application Structure Ident" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.CGM_ApplicationStructureName" Type="String" DefaultLabel="CGM Application Structure Name" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.CGM_Id" Type="String" DefaultLabel="CGM Id" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.CGM_hotspotTitle" Type="String" DefaultLabel="CGM Hotspot Title" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.C_created" Type="String" DefaultLabel="C_created" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.C_modified" Type="String" DefaultLabel="C_modified" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.PLM_ExternalID" Type="String" DefaultLabel="PLM_ExternalID" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.ReferenceName" Type="String" DefaultLabel="Reference Name" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.RelativeMatrix" Type="String" DefaultLabel="RelativeMatrix" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.V_Name" Type="String" DefaultLabel="V_Name" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.V_discipline" Type="String" DefaultLabel="V_discipline" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.V_maturity" Type="String" DefaultLabel="V_maturity" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.V_nature" Type="String" DefaultLabel="V_nature" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+<Meta Name="Meta.V_version" Type="String" DefaultLabel="V_version" Mergeable="1" AnimAble="1" VizAble="1" VizOrder="-1" VizGroup="27"/>
+</MetaProperties>
+</Server>
+<Server Type="CLitKBOMManager">
+<BOM.Filter Value="0"/>
+<BOM.AutoFilter Value="1"/>
+<ColumnTreeList.ColumnList>
+<ColumnTree>
+<ColumnTree.Name Value="Bom.Description"/>
+<ColumnTree.Width Value="200"/>
+<ColumnTree.CommonRoot Value="0"/>
+<ColumnTree.Label Value=""/>
+</ColumnTree>
+<ColumnTree>
+<ColumnTree.Name Value="Actor.BomId"/>
+<ColumnTree.Width Value="50"/>
+<ColumnTree.CommonRoot Value="0"/>
+<ColumnTree.Label Value=""/>
+</ColumnTree>
+<ColumnTree>
+<ColumnTree.Name Value="Bom.Quantity"/>
+<ColumnTree.Width Value="50"/>
+<ColumnTree.CommonRoot Value="0"/>
+<ColumnTree.Label Value=""/>
+</ColumnTree>
+</ColumnTreeList.ColumnList>
+<BOM.Sort.Ascendant Value="1"/>
+<BOM.Sort.PropertyName Value="Bom.Description"/>
+</Server>
+<Server Type="CLitKDisplayDataManager">
+<ColumnTreeList.ColumnList/>
+<DisplayData.AssemblyTree.MultiColumn Value="0"/>
+<DisplayData.AssemblyTree.AlphabeticSort Value="0"/>
+<DisplayData.AssemblyTree.Views.AlphabeticSort Value="0"/>
+<DisplayData.AssemblyTree.ColumnWidth Value="150"/>
+</Server>
+<Server Type="CLitSnapManager"/>
+<Server Type="CLitViewportManager">
+<CameraSmoothThreshold Value="5000"/>
+<CameraSmoothTime Value="990"/>
+<HighLighting Value="1"/>
+<OutlineAngle Value="0.6"/>
+<OutlineColor R="0" G="0" B="32"/>
+<OutlineColorPerActor Value="0"/>
+<BkLogo Value="0"/>
+<BkLogoPath Value=""/>
+<ViewUser1 Value="Custom 1;30;30;ortho;"/>
+<ViewUser2 Value="Custom 2;120;30;ortho;"/>
+<ViewUser3 Value="Custom 3;0;0;ortho;"/>
+<ViewUser4 Value="Custom 4;45;0;ortho;"/>
+<PmiAutoFade Value="0"/>
+<Lighting Value="1"/>
+<GhostAlpha Value="8"/>
+<SelectionColor R="255" G="128" B="0"/>
+<SelectionAssyColor R="0" G="128" B="255"/>
+<HighLightColor R="0" G="255" B="0"/>
+<HighLightAssyColor R="0" G="128" B="255"/>
+<CrossHAlwaysOnTop Value="1"/>
+<SelectionHiddenEdges Value="1"/>
+<SelectionColorIntensityFactor Value="1"/>
+<HighlightHiddenEdges Value="1"/>
+<HighlightColorIntensityFactor Value="1"/>
+<CrossHSelectionColor R="255" G="128" B="0"/>
+<CrossHHighlightColor R="0" G="255" B="0"/>
+<CrossHAlpha Value="128"/>
+<CrossHBackCulling Value="0"/>
+<RenderMode Value="0"/>
+<PrimitiveOffset Value="3"/>
+<Layout Value="0"/>
+</Server>
+<Server Type="CLitViewManager"/>
+<Server Type="CLitKSelectionManager"/>
+<Server Type="CLitImageManager"/>
+<Server Type="CLitIOManager" FileIdent="8b1cd59f5b42790d">
+<IOImportMassProperties Value="0"/>
+<IOLanguage Value=""/>
+<IOPackage64Bits Value="0"/>
+<IOUseSmgView Value="0"/>
+<IOUseInternalSmgView Value="0"/>
+<IOFileSmgView Value=""/>
+<IOProfileHighRes Value=""/>
+<IOProfileVecto Value=""/>
+<IOReduceAccuracy Value="0"/>
+<IOReduceAccuracyValue Value="0.1"/>
+<IOCompressionBits Value="16"/>
+<IOWriteNormals Value="1"/>
+<IOWriteOutlines Value="0"/>
+<IODeleteEmptyGroups Value="0"/>
+<AVIChangeWndResolution Value="0"/>
+<AVIWidth Value="600"/>
+<AVIHeight Value="400"/>
+<AVIRange Value="0"/>
+<AVIRangeStart Value="0"/>
+<AVIRangeEnd Value="0"/>
+<IOImportAsBodies Value="1"/>
+<IOMergeFileInOneActor Value="1"/>
+<IOMergeFileInOneActorUsingCGR Value="1"/>
+<IOMergeFileInOneFile Value="1"/>
+<IOImportPoints Value="0"/>
+<IOImportTextures Value="0"/>
+<IOImportPMIs Value="0"/>
+<IOImportPMIsOverrideColor Value="0"/>
+<IOImportPMIsOverriddenColor R="0" G="0" B="0"/>
+<IOImportCurves Value="0"/>
+<IOImportFreeFaces Value="0"/>
+<IOImportNoShow Value="1"/>
+<IOImportGraphicData Value="0"/>
+<IOUseFlatMethod Value="4"/>
+<IONodeFeatureName Value="0"/>
+<IONodeInstanceName Value="0"/>
+<IOImportMetas Value="1"/>
+<IOOverloadActorNamesInAssemblyTree Value="0"/>
+<IOOverloadedActorPropertyName Value="V_Name"/>
+<IOImportMetaDisciplines Value="CATPIP;PIP;ExtPIP;CATTUB;TUB;ExtTUB;CATELE;ELE;ExtELE"/>
+<IOImportCoordinateSystem Value="0"/>
+<IO3dxmlImportOnlyLeafGeometries Value="1"/>
+<IOSWImportGraphicData Value="0"/>
+<IOSWImportCloneSamePartInstances Value="1"/>
+<IOSWImportBOM Value="1"/>
+<IOSWImportEnvelope Value="1"/>
+<IOSWImportExplodeViews Value="1"/>
+<IOSWImportAppearance Value="1"/>
+<IOSWImportConfigurations Value="1"/>
+<IOImportGeometriesAsTriangleStripSet Value="1"/>
+<IOImportCurvesStayOnTop Value="0"/>
+<IOImportPointsStayOnTop Value="0"/>
+<IOCV5ManageGeometryInCapture Value="1"/>
+<IOManageTreeOrder Value="0"/>
+<IOCV5ManageFtaMirroring Value="0"/>
+<IOCV4TranslateOnlyRootEntities Value="1"/>
+<IOImportViews Value="1"/>
+<IOImportSWLightweight Value="1"/>
+<IOImportSWAutoRegisterPlugin Value="1"/>
+<IOFilterFeatures Value="0"/>
+<IOFeaturesFilterPath Value=""/>
+<IOFeaturesFilter>
+<IOFeaturesFilter/>
+</IOFeaturesFilter>
+<IOImportSWConfigName Value=""/>
+<IOImportRepresentationFromName Value=""/>
+<IORefinement Value="0.5"/>
+<IOHealing Value="0"/>
+<IORefinementType Value="0"/>
+<IORelativeRefinementFunction Value="0"/>
+<IOSetChordalError Value="1"/>
+<IOSetNormalDeviation Value="0"/>
+<IOSetEdgeLength Value="0"/>
+<IOChordalErrorValue Value="0.2"/>
+<IONormalDeviationValue Value="20"/>
+<IOEdgeLengthValue Value="20"/>
+<IOIdentifierType Value="1"/>
+<IOPDFPublishType Value="0"/>
+<IOPDFTemplate Value=""/>
+<IOU3dScaleFactor Value="1"/>
+<UpdateAddNewObjects Value="0"/>
+<UpdateRemoveOldObjects Value="0"/>
+<UpdateModifyGeometry Value="1"/>
+<UpdateCheckIssuedFrom Value="0"/>
+<UpdateAllOccurences Value="0"/>
+<View.VisibleBehavior Value="2"/>
+<ExportOnlyVisible Value="1"/>
+<ExportCollaborations Value="0"/>
+<LaunchAction Value="0"/>
+<OutlineOnDemand Value="1"/>
+<ViewNameTemplate Value="View %viewnumber%"/>
+<History Type="CLitVersionHistoryList" CRC="2903182267" LastVersionNumber="1.0.3" AutoSaveNumber="4">
+<Server Type="CLitList">
+<CLitVersionHistory>
+<VersionNumber Value="1.0.0"/>
+<AutoSaveNumber Value="1"/>
+<UserName Value="yhzhu"/>
+<DateTime Year="2026" Month="2" Day="14" Hour="11" Min="25" Sec="10"/>
+<Product Value="SOLIDWORKS Composer Converter R2021 HF3 x64 Edition - Build 7.8.3.21071 (09/14/2020)"/>
+<Comment Value="Imported in SOLIDWORKS Composer"/>
+</CLitVersionHistory>
+<CLitVersionHistory>
+<VersionNumber Value="1.0.1"/>
+<AutoSaveNumber Value="1"/>
+<UserName Value="SOLIDWORKS Composer"/>
+<DateTime Year="2026" Month="2" Day="14" Hour="11" Min="25" Sec="11"/>
+<Product Value="SOLIDWORKS Composer R2021 HF3 x64 Edition - Build 7.8.3.21071 (09/14/2020)"/>
+<Comment Value="***注意***：此文件在此版本之前的历史记录可能已更改。"/>
+</CLitVersionHistory>
+<CLitVersionHistory>
+<VersionNumber Value="1.0.2"/>
+<AutoSaveNumber Value="3"/>
+<UserName Value="yhzhu"/>
+<DateTime Year="2026" Month="2" Day="14" Hour="11" Min="56" Sec="31"/>
+<Product Value="SOLIDWORKS Composer R2021 HF3 x64 Edition - Build 7.8.3.21071 (09/14/2020)"/>
+<Comment Value=""/>
+</CLitVersionHistory>
+<CLitVersionHistory>
+<VersionNumber Value="1.0.3"/>
+<AutoSaveNumber Value="4"/>
+<UserName Value="yhzhu"/>
+<DateTime Year="2026" Month="2" Day="14" Hour="13" Min="10" Sec="19"/>
+<Product Value="SOLIDWORKS Composer R2021 HF3 x64 Edition - Build 7.8.3.21071 (09/14/2020)"/>
+<Comment Value=""/>
+</CLitVersionHistory>
+</Server>
+</History>
+<RightManager Value="1186828018" CRC="881202807"/>
+</Server>
+<Server Type="CLitQueryManager"/>
+<Server Type="CLitTextureManager"/>
+<Server Type="CLitLoadOnDemandManager"/>
+<Server Type="CLitLinkManager"/>
+<Server Type="CLitVideoCameraManager"/>
+<Server Type="CLitClearanceCheckingManager"/>
+<Server Type="CLitCalloutManager">
+<CalloutMinSize Value="0"/>
+<ShowCalloutExponentX1 Value="0"/>
+<CalloutAutoSize Value="0"/>
+</Server>
+<Server Type="CLitClearanceRealTimeManager"/>
+<Server Type="CLitKinematicManager"/>
+<Server Type="CLitKProcessManager"/>
+<Server Type="CLitPaperOutputManager">
+<Vectorize.Paper.Format Value="A4"/>
+<Vectorize.Paper.Width Value="210"/>
+<Vectorize.Paper.Height Value="297"/>
+<Vectorize.Paper.Landscape Value="1"/>
+<PaperOutput.PointSize Value="2"/>
+<PaperOutput.LineWidth Value="0.5"/>
+<PaperOutput.ArrowSize Value="4"/>
+<PaperOutput.FontSize Value="11"/>
+<PaperOutput.CSSize Value="20"/>
+<PaperOutput.QuotationRedLineWidth Value="1"/>
+<PaperOutput.size Value="0"/>
+</Server>
+<Server Type="CLitUnitManager">
+<Unit.Length Type="0" Range="1" Precision="2" Separator="46" ShowName="0" RangeLitToSI="1"/>
+<Unit.Angle Type="1" Range="0" Precision="2" Separator="46" ShowName="0" RangeLitToSI="1"/>
+<Unit.Area Type="6" Range="2" Precision="2" Separator="46" ShowName="0" RangeLitToSI="1"/>
+<Unit.Volume Type="7" Range="2" Precision="2" Separator="46" ShowName="0" RangeLitToSI="1"/>
+</Server>
+<Server Type="CLitVectorizeManager">
+<CGMMetafileName Value=""/>
+</Server>
+<Server Type="CLitSelectionHotSpotManager"/>
+<Server Type="CLitStepManager">
+<NextTagID Value="1"/>
+</Server>
+<Server Type="CLitServerModifiable">
+<CLitAssyRoot Ident="-1" NodeType="0">
+<Neutral>
+<Actor.Name Value="prd00000001_oNWWNOk+++++3++-ID+HN"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000001_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000001_oNWWNOk+++++3++-ID+HN"/>
+<Meta.V_Name Value="KR300_R2500_ultra"/>
+<Meta.V_discipline Value="Robot"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks/>
+<CLitActorMesh Ident="Pprd00000007_oNWWNOk+++++3++-ID+HN" IdentGeom="954bb378148ad891">
+<MeshAttributes>
+<BBox>
+<Min X="-200.3439" Y="-428.242" Z="-266.5529"/>
+<Max X="1314.33" Y="5" Z="263.8652"/>
+</BBox>
+<NbTriangles Value="4503"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="350" Y="0" Z="705.0001"/>
+<VX X="-4.371139e-08" Y="0" Z="1"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="351.3438" Y="-211.621" Z="1261.993"/>
+<VX X="-4.371139e-08" Y="0" Z="1"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000007_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000007_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.Axis Value="2"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000007_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000007_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="-4.37113882867379e-08 0 1 0 1 0 -1 0 -4.37113882867379e-08 350 0 705.0001220703131"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.2"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="350" Y="0" Z="705.0001"/>
+<VX X="-4.371139e-08" Y="0" Z="1"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="350" Y="0" Z="705.0001"/>
+<VX X="-4.371139e-08" Y="0" Z="1"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Axis Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+<CLitActorMesh Ident="Pprd00000003_oNWWNOk+++++3++-ID+HN" IdentGeom="8fad6f9dbe49cf18">
+<MeshAttributes>
+<BBox>
+<Min X="-629.67" Y="-503.46" Z="-30"/>
+<Max X="503.46" Y="503.46" Z="351.7115"/>
+</BBox>
+<NbTriangles Value="7086"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="0" Y="0" Z="30"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="-63.10501" Y="0" Z="190.8557"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000003_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000003_oNWWNOk+++++3++-ID+HN"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000003_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000003_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="1 0 0 0 1 0 0 0 1 0 0 30"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.0"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks/>
+</CLitActorMesh>
+<CLitActorMesh Ident="Pprd00000013_oNWWNOk+++++3++-ID+HN" IdentGeom="8e88b2e600b350d0">
+<MeshAttributes>
+<BBox>
+<Min X="-277.5002" Y="-104.036" Z="-104.036"/>
+<Max X="89.12988" Y="104.0361" Z="104.0361"/>
+</BBox>
+<NbTriangles Value="1201"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="1255.815" Y="4.196167e-05" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000013_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000013_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.Axis Value="2"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000013_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000013_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="1 0 0 0 1 0 0 0 1 1350 0 1813.99963378906"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.4"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Axis Value="0"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+<CLitTargetObject Ident="CLitTargetObjectId" NeutralVisibility="0">
+<Dynamic>
+<Anchor>1001#</Anchor>
+</Dynamic>
+<Neutral>
+<Anchor.1001 AnchorId="1001" DragAble="1">
+<Frame>
+<Origin X="480.2149" Y="0" Z="1017.423"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+</Anchor.1001>
+<TargetDOF.AutoMode Value="0"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Anchor.1001 AnchorId="1001" DragAble="1">
+<Frame>
+<Origin X="480.2149" Y="0" Z="1017.423"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+</Anchor.1001>
+</Key>
+</Track>
+</Tracks>
+</CLitTargetObject>
+<CLitActorMesh Ident="Pprd00000009_oNWWNOk+++++3++-ID+HN" IdentGeom="88124fe670e77c4f">
+<MeshAttributes>
+<BBox>
+<Min X="-497.5007" Y="-36.9962" Z="-59.9941"/>
+<Max X="62.98603" Y="32.99602" Z="60.00535"/>
+</BBox>
+<NbTriangles Value="494"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="150" Y="-240" Z="705.0001"/>
+<VX X="0.9932483" Y="0" Z="0.1160081"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="-65.79112" Y="-242.0001" Z="679.8021"/>
+<VX X="0.9932483" Y="0" Z="0.1160081"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000009_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000009_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.Axis Value="2"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000009_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000009_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="0.9932482698840971 0 0.116008078909391 0 1 0 -0.116008078909391 0 0.9932482698840971 150 -240 705.0001220703131"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.p"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="150" Y="-240" Z="705.0001"/>
+<VX X="0.9932483" Y="0" Z="0.1160081"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="150" Y="-240" Z="705.0001"/>
+<VX X="0.9932483" Y="0" Z="0.1160081"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Axis Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+<CLitActorMesh Ident="Pprd00000011_oNWWNOk+++++3++-ID+HN" IdentGeom="89cd65937fd42190">
+<MeshAttributes>
+<BBox>
+<Min X="-448" Y="-178" Z="-249.4399"/>
+<Max X="754.9998" Y="323.9998" Z="179.8459"/>
+</BBox>
+<NbTriangles Value="4657"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="349.9999" Y="0" Z="1855"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="503.4998" Y="72.9999" Z="1820.203"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000011_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000011_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.Axis Value="2"/>
+<KinematicLink.BoundariesActivation Value="0"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000011_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000011_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="1 0 0 0 1 0 0 0 1 349.999938964844 0 1854.99963378906"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.3"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="349.9999" Y="0" Z="1855"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="349.9999" Y="0" Z="1855"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Axis Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.BoundariesActivation Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+<CLitActorMesh Ident="Pprd00000017_oNWWNOk+++++3++-ID+HN" IdentGeom="9e50fedbce7b097a">
+<MeshAttributes>
+<BBox>
+<Min X="204.9999" Y="-100" Z="-99.80042"/>
+<Max X="240.0999" Y="100" Z="99.7998"/>
+</BBox>
+<NbTriangles Value="2578"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="1572.55" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000017_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000017_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.Axis Value="2"/>
+<KinematicLink.BoundariesActivation Value="0"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000017_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000017_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="1 0 0 0 1 0 0 0 1 1350 0 1813.99963378906"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.6"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Axis Value="0"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.BoundariesActivation Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+<CLitActorMesh Ident="Pprd00000015_oNWWNOk+++++3++-ID+HN" IdentGeom="a7fcc5ceaee49184">
+<MeshAttributes>
+<BBox>
+<Min X="-120.1101" Y="-138.6941" Z="-120.11"/>
+<Max X="213.0002" Y="186.247" Z="120.11"/>
+</BBox>
+<NbTriangles Value="4754"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="1396.445" Y="23.77647" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000015_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000015_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.Axis Value="2"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000015_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000015_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="1 0 0 0 1 0 0 0 1 1350 0 1813.99963378906"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.5"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="1350" Y="0" Z="1814"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Axis Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+<CLitActorMesh Ident="Pprd00000019_oNWWNOk+++++3++-ID+HN" IdentGeom="b482ca2740a5a70a">
+<MeshAttributes>
+<BBox>
+<Min X="-62.98612" Y="-60.99962" Z="-181.5693"/>
+<Max X="504.014" Y="64.99963" Z="181.5691"/>
+</BBox>
+<NbTriangles Value="1668"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="-446.9557" Y="-244" Z="635.2754"/>
+<VX X="0.9932478" Y="0" Z="0.116012"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="-227.9307" Y="-242" Z="660.8575"/>
+<VX X="0.9932478" Y="0" Z="0.116012"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000019_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000019_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.Axis Value="2"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000019_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000019_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="0.9932478144116771 0 0.116011978547122 0 1 0 -0.116011978547122 0 0.9932478144116771 -446.955749511719 -244 635.2753906249999"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.c"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="-446.9557" Y="-244" Z="635.2754"/>
+<VX X="0.9932478" Y="0" Z="0.116012"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="-446.9557" Y="-244" Z="635.2754"/>
+<VX X="0.9932478" Y="0" Z="0.116012"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Axis Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+<CLitActorMesh Ident="Pprd00000005_oNWWNOk+++++3++-ID+HN" IdentGeom="b0be415638e60fc6">
+<MeshAttributes>
+<BBox>
+<Min X="-517.851" Y="-254" Z="215.6"/>
+<Max X="565.768" Y="280.9557" Z="890.808"/>
+</BBox>
+<NbTriangles Value="6141"/>
+</MeshAttributes>
+<Neutral>
+<Actor.GeometryType Value="1"/>
+<Actor.Location>
+<Frame>
+<Origin X="0" Y="0" Z="30"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="23.9585" Y="13.47787" Z="583.204"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+<Actor.Name Value="prd00000005_oNWWNOk+++++3++-ID+HN"/>
+<Actor.ToolTip Value="prd00000005_oNWWNOk+++++3++-ID+HN"/>
+<KinematicLink.BoundariesActivation Value="0"/>
+<KinematicLink.Type Value="0"/>
+<Meta.C_created Value="1713936819"/>
+<Meta.C_modified Value="1713936820"/>
+<Meta.PLM_ExternalID Value="prd00000005_oNWWNOk+++++3++-ID+HN"/>
+<Meta.ReferenceName Value="prd00000005_oNWWNOk+++++3++-ID+HN"/>
+<Meta.RelativeMatrix Value="1 0 0 0 1 0 0 0 1 0 0 30"/>
+<Meta.V_Name Value="KR300_R2500_ultra:KR300_R2500_ultra.1"/>
+<Meta.V_maturity Value="PRIVATE"/>
+<Meta.V_nature Value="2"/>
+<Meta.V_version Value="A"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Actor.Location>
+<Frame>
+<Origin X="0" Y="0" Z="30"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Frame>
+<Pivot>
+<Origin X="0" Y="0" Z="30"/>
+<VX X="1" Y="0" Z="0"/>
+<VY X="0" Y="1" Z="0"/>
+</Pivot>
+</Actor.Location>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.BoundariesActivation Value="1"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<KinematicLink.Type Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorMesh>
+</CLitAssyRoot>
+<CLitVectorImageBOM Ident="CLitActorBOMId">
+<Dynamic/>
+<Neutral>
+<Actor.Alpha Value="255"/>
+<Actor.Name Value="BOM"/>
+<Actor.ToolTip Value="BOM"/>
+<Text.Font CharSet="134" ClipPrecision="0" Escapement="0" FaceName="SimSun" Height="-11" Italic="0" Orientation="0" OutPrecision="0" PitchAndFamily="0" Quality="0" StrikeOut="0" Underline="0" Weight="400" Width="0"/>
+<Widget.Freeze Value="0"/>
+<Widget.Left Value="7"/>
+<Widget.Top Value="150.5"/>
+<Widget.Height Value="52.5"/>
+<Widget.Width Value="283"/>
+<Widget.BOM.Position Value="1"/>
+<Widget.BOM.Percentage Value="25"/>
+<Widget.BOM.FilterOnVisibleCallouts Value="1"/>
+<Widget.ShadowOpacity Value="140"/>
+<Widget.BOM.LabelCellColor R="240" G="240" B="255"/>
+<Widget.BOM.OddCellColor R="255" G="255" B="255"/>
+<Widget.BOM.EvenCellColor R="240" G="240" B="255"/>
+<Widget.BOM.TextCellColor R="0" G="0" B="0"/>
+<Widget.BOM.TextLabelColor R="0" G="0" B="0"/>
+<Widget.BOM.AdvancedHighlightEnabled Value="0"/>
+<Widget.BOM.FilterBOMIDCallouts Value="0"/>
+<Widget.ShadowEnable Value="0"/>
+<Widget.ShadowDistance Value="3.000000"/>
+<Widget.ShadowOrientation Value="45"/>
+<Widget.ShadowBlur Value="12"/>
+</Neutral>
+<Tracks/>
+</CLitVectorImageBOM>
+<CLitActorGround Ident="CLitActorGroundId">
+<Neutral>
+<Actor.Location>
+<Frame/>
+<Pivot/>
+</Actor.Location>
+<Actor.Name Value="地面"/>
+<Texture.UV.Scale Value="50"/>
+<Viewport.Render.GroundGrid Value="1"/>
+<Viewport.Render.GroundShadows Value="0"/>
+<Viewport.Render.GroundShadowsNbPass Value="8"/>
+<Ground.LocalLocation>
+<Frame/>
+<Pivot/>
+</Ground.LocalLocation>
+<Ground.Auto.Size Value="1"/>
+<Ground.Auto.Center Value="1"/>
+<Ground.Auto.Height Value="1"/>
+<Ground.Auto.Fit Value="1"/>
+<Ground.Diameter Value="5"/>
+<Viewport.Rennder.GroundTexture Value="%DS%"/>
+<Ground.Color R="255" G="255" B="255"/>
+<Viewport.Rennder.GroundAlpha Value="255"/>
+<Ground.FallOff Value="33"/>
+<Viewport.Render.GroundReflect Value="0"/>
+<Viewport.Rennder.GroundReflect.Opacity Value="127"/>
+<Ground.Grid.Show Value="1"/>
+<Ground.Grid.Color R="0" G="0" B="0"/>
+<Ground.Grid.Alpha Value="76.5"/>
+<Ground.Grid.SizeRatio Value="100"/>
+<Ground.Grid.Scale Value="1"/>
+<Ground.Border.Show Value="0"/>
+<Ground.Border.Color R="125" G="125" B="125"/>
+<Viewport.Render.GroundReflect.Blur Value="1"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Viewport.Render.GroundGrid Value="1"/>
+</Key>
+</Track>
+</Tracks>
+</CLitActorGround>
+<CLitBOMInfo>
+<Neutral/>
+<Tracks/>
+</CLitBOMInfo>
+<CLitCameraActor Ident="CameraActorId" NeutralVisibility="0">
+<Dynamic>
+<Anchor>1#2#</Anchor>
+</Dynamic>
+<Neutral>
+<Actor.Color R="255" G="255" B="255"/>
+<Actor.Name Value="照相机"/>
+<Navigator.Camera.Fov Value="0.7853982"/>
+<Navigator.Camera.Height Value="1"/>
+<Navigator.Camera.Proj.Persp Value="1"/>
+<Anchor.1 AnchorId="1" DragAble="1">
+<Frame>
+<Origin X="2693.083" Y="2212.868" Z="3230.291"/>
+<VX X="-0.7071068" Y="0.7071068" Z="0"/>
+<VY X="-0.4082483" Y="-0.4082483" Z="0.8164966"/>
+</Frame>
+</Anchor.1>
+<Anchor.2 AnchorId="2" DragAble="1">
+<Frame>
+<Origin X="480.2149" Y="0" Z="1017.423"/>
+<VX X="-0.7071068" Y="0.7071068" Z="0"/>
+<VY X="-0.4082483" Y="-0.4082483" Z="0.8164966"/>
+</Frame>
+</Anchor.2>
+<Navigator.Camera.Interpolator Value="0"/>
+<Navigator.Camera.Arcball Value="1"/>
+<Camera.Pitch Value="1"/>
+<Camera.Roll Value="1"/>
+<Camera.Yaw Value="1"/>
+<Camera.LockDistCOI Value="0"/>
+<Camera.DistCOI Value="3832.8"/>
+</Neutral>
+<Tracks/>
+</CLitCameraActor>
+<CLitViewport Ident="a31156214866882f" IdentView="0">
+<Neutral>
+<Navigator.Camera.Vertical Value="2"/>
+<Viewport.Bk.Color R="255" G="255" B="255"/>
+<Viewport.Bk.Image.FillMode Value="0"/>
+<Viewport.Bk.Image.Path Value=""/>
+<Viewport.BkFoot.Color R="115" G="125" B="153"/>
+</Neutral>
+<Tracks>
+<Track>
+<Key Time="0">
+<Navigator.Camera.Vertical Value="2"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<Viewport.Bk.Color R="255" G="255" B="255"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<Viewport.Bk.Image.FillMode Value="0"/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<Viewport.Bk.Image.Path Value=""/>
+</Key>
+</Track>
+<Track>
+<Key Time="0">
+<Viewport.BkFoot.Color R="115" G="125" B="153"/>
+</Key>
+</Track>
+</Tracks>
+<CLitNavigator Ident="885181bc4ebde055">
+<Neutral>
+<Navigator.Fly.Speed Value="0.005"/>
+<Navigator.Compass.SensitifMode Value="1"/>
+<Navigator.Compass.SizePixel Value="80"/>
+<Navigator.Compass.AbsoluteSize Value="1"/>
+<Navigator.Compass.Size Value="0.1"/>
+<Navigator.Compass.Translation X="0" Y="0" Z="0"/>
+<Navigator.Compass.GeomPath Value=""/>
+<Navigator.Compass.Visibility Value="1"/>
+<Navigator.Compass.Frame.Alignment/>
+</Neutral>
+<Tracks/>
+</CLitNavigator>
+<CLitView Ident="b493bfdac6fd7ee1" Name="SMG layer animation" Type="2" AppliedToDigger="1" AppliedToObject="1" AppliedToVisibility="1" AppliedToSelection="0" AppliedZoomFitAll="0" AppliedLocationProp="0" AppliedToMaterialProp="0" AppliedToOpacityProp="0" AppliedToLinkProp="0" AppliedToSelectedProperties="0" AppliedToHotSpotProperties="1" IsUsedByUpdatableCapture="0" IsViewLocked="0" AppliedToProperties="1">
+<Ghostly/>
+<Living>-1#CLitActorGroundId#b8175ff15c48aadd#</Living>
+</CLitView>
+<CLitDigger Ident="-1">
+<Neutral/>
+<Tracks/>
+<CLitDigClipPlane Ident="-1">
+<Neutral/>
+<Tracks/>
+</CLitDigClipPlane>
+<CLitDigOnionSkin Ident="-1">
+<Neutral/>
+<Tracks/>
+</CLitDigOnionSkin>
+<CLitDigXRay Ident="-1">
+<Neutral/>
+<Tracks/>
+</CLitDigXRay>
+<CLitDigZoom Ident="-1">
+<Neutral/>
+<Tracks/>
+</CLitDigZoom>
+</CLitDigger>
+</CLitViewport>
+</Server>
+<Server Type="CLitList"/>
+<Server Type="CLitList"/>
+<Server Type="CLitList">
+<CLitView Ident="ab0afce95bcfa98b" Name="KR300_R2500_ultra" Type="2" AppliedToDigger="1" AppliedToObject="1" AppliedToVisibility="1" AppliedToSelection="0" AppliedZoomFitAll="0" AppliedLocationProp="0" AppliedToMaterialProp="0" AppliedToOpacityProp="0" AppliedToLinkProp="0" AppliedToSelectedProperties="0" AppliedToHotSpotProperties="1" IsUsedByUpdatableCapture="0" IsViewLocked="0" AppliedToProperties="1">
+<Ghostly/>
+<Living>Pprd00000007_oNWWNOk+++++3++-ID+HN#Pprd00000003_oNWWNOk+++++3++-ID+HN#Pprd00000013_oNWWNOk+++++3++-ID+HN#Pprd00000009_oNWWNOk+++++3++-ID+HN#Pprd00000011_oNWWNOk+++++3++-ID+HN#Pprd00000017_oNWWNOk+++++3++-ID+HN#Pprd00000015_oNWWNOk+++++3++-ID+HN#Pprd00000019_oNWWNOk+++++3++-ID+HN#Pprd00000005_oNWWNOk+++++3++-ID+HN#</Living>
+<Invisible/>
+</CLitView>
+</Server>
+<Server Type="CLitList"/>
+<Server Type="CLitKKeyframer">
+<Play FPS="30" InterFramesMax="5"/>
+<Markers/>
+</Server>
+</DocumentSMG>

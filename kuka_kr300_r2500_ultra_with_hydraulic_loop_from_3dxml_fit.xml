@@ -1,0 +1,107 @@
+<mujoco model="kuka_kr300_r2500_ultra_with_hydraulic_loop">
+  <compiler angle="radian" meshdir="." autolimits="true" inertiafromgeom="true" />
+  <option gravity="0 0 -9.81" timestep="0.001" integrator="implicitfast" iterations="200" />
+
+  <default>
+    <geom density="800" contype="0" conaffinity="0" />
+    <joint damping="8" armature="0.2" frictionloss="0.05" />
+  </default>
+
+  <asset>
+    <mesh name="mesh_base" file="KUKA-KR-300-R2500-ultra-base.stl" />
+    <mesh name="mesh_1" file="KUKA-KR-300-R2500-ultra-1.stl" />
+    <mesh name="mesh_2" file="KUKA-KR-300-R2500-ultra-2.stl" />
+    <mesh name="mesh_3" file="KUKA-KR-300-R2500-ultra-3.stl" />
+    <mesh name="mesh_4" file="KUKA-KR-300-R2500-ultra-4.stl" />
+    <mesh name="mesh_5" file="KUKA-KR-300-R2500-ultra-5.stl" />
+    <mesh name="mesh_6" file="KUKA-KR-300-R2500-ultra-6.stl" />
+    <mesh name="mesh_7" file="KUKA-KR-300-R2500-ultra-7.stl" />
+    <mesh name="mesh_8" file="KUKA-KR-300-R2500-ultra-8.stl" />
+
+    <mesh name="vmesh_base" file="obj/0.obj" />
+    <mesh name="vmesh_1" file="obj/1.obj" />
+    <mesh name="vmesh_2" file="obj/2.obj" />
+    <mesh name="vmesh_3" file="obj/3.obj" />
+    <mesh name="vmesh_4" file="obj/4.obj" />
+    <mesh name="vmesh_5" file="obj/5.obj" />
+    <mesh name="vmesh_6" file="obj/6.obj" />
+    <mesh name="vmesh_7" file="obj/7.obj" />
+    <mesh name="vmesh_8" file="obj/8.obj" />
+  </asset>
+
+  <worldbody>
+    <light name="key_light" pos="3 0 4" dir="-1 0 -1" directional="true" diffuse="0.9 0.9 0.9"/>
+    <light name="fill_light" pos="-2 2 3" dir="0 -0.3 -1" directional="true" diffuse="0.35 0.35 0.4"/>
+    <geom name="ground" type="plane" size="8 8 0.1" pos="0 0 0" rgba="0.2 0.25 0.2 1" friction="1.0 0.02 0.001"/>
+    <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+      <geom type="mesh" mesh="mesh_base" pos="-0 -0 -0" quat="1 0 0 0"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+      <geom type="mesh" mesh="vmesh_base" mass="0" rgba="0.10 0.10 0.12 1" pos="-0 -0 -0" quat="1 0 0 0"  contype="0" conaffinity="0" group="1" />
+
+      <body name="link1" pos="0 0 0.675" quat="1 0 0 0">
+        <joint name="joint1" type="hinge" axis="0 0 1" range="-3.22885912 3.22885912" />
+        <geom type="mesh" mesh="mesh_1" pos="-0 -0 -0.675" quat="1 -0 0 -0"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+        <geom type="mesh" mesh="vmesh_1" mass="0" rgba="0.95 0.45 0.07 1" pos="-0 -0 -0.675" quat="1 -0 0 -0"  contype="0" conaffinity="0" group="1" />
+
+        <body name="balancer_cylinder" pos="-0.446956 -0.244 -0.039725" quat="0.998323137 8.81349003e-20 -0.0578870738 -1.51997854e-18">
+          <joint name="balancer_base_hinge" type="hinge" axis="0 1 0" range="-1.57079633 1.57079633" />
+          <geom type="mesh" mesh="mesh_7" pos="0.370535487 1.12830399e-18 -0.682676676" quat="0.998323137 -8.81349003e-20 0.0578870738 1.51997854e-18"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+          <geom type="mesh" mesh="vmesh_7" mass="0" rgba="0.08 0.08 0.09 1" pos="0.370535487 1.12830399e-18 -0.682676676" quat="0.998323137 -8.81349003e-20 0.0578870738 1.51997854e-18"  contype="0" conaffinity="0" group="1" />
+
+          <body name="balancer_rod" pos="0.603261756 0 -8.17124146e-17" quat="1 0 0 0">
+            <joint name="balancer_slide" type="slide" axis="1 0 0" range="0 0.6" damping="40" armature="0.5" frictionloss="10" />
+            <geom type="mesh" mesh="mesh_8" pos="-0.232726269 1.12830399e-18 -0.682676676" quat="0.998323137 -8.81349003e-20 0.0578870738 1.51997854e-18"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+            <geom type="mesh" mesh="vmesh_8" mass="0" rgba="0.28 0.30 0.34 1" pos="-0.232726269 1.12830399e-18 -0.682676676" quat="0.998323137 -8.81349003e-20 0.0578870738 1.51997854e-18"  contype="0" conaffinity="0" group="1" />
+
+            <site name="rod_pin" pos="0 0 0" size="0.01" />
+          </body>
+        </body>
+        <body name="link2" pos="0.35 0 0.03" quat="0.5 -0.5 -0.5 -0.5">
+          <joint name="joint2" type="hinge" axis="0 0 1" range="-0.872664626 1.48352986" />
+          <geom type="mesh" mesh="mesh_2" pos="-0.675 -0.35 -1.99005105e-17" quat="0.5 0.5 0.5 0.5"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+          <geom type="mesh" mesh="vmesh_2" mass="0" rgba="0.95 0.45 0.07 1" pos="-0.675 -0.35 -1.99005105e-17" quat="0.5 0.5 0.5 0.5"  contype="0" conaffinity="0" group="1" />
+
+          <body name="link2_balancer_anchor" pos="0.03 -0.197737199 1.21079114e-17" quat="0.528105106 0.528105106 0.470218032 0.470218032">
+            <site name="arm_pin" pos="0 0 0" size="0.01" />
+          </body>
+          <body name="link3" pos="1.15 0 -0" quat="1 0 -0 -0">
+            <joint name="joint3" type="hinge" axis="0 0 1" range="-3.66519143 1.13446401" />
+            <geom type="mesh" mesh="mesh_3" pos="-1.825 -0.35 -1.99005105e-17" quat="0.5 0.5 0.5 0.5"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+            <geom type="mesh" mesh="vmesh_3" mass="0" rgba="0.95 0.45 0.07 1" pos="-1.825 -0.35 -1.99005105e-17" quat="0.5 0.5 0.5 0.5"  contype="0" conaffinity="0" group="1" />
+
+            <body name="link4" pos="-0.041 1 0" quat="0.707106781 -0.707106781 0 -0">
+              <joint name="joint4" type="hinge" axis="0 0 1" range="-6.10865238 6.10865238" />
+              <geom type="mesh" mesh="mesh_4" pos="-1.784 -1.72001643e-16 -1.35" quat="4.32978028e-17 0.707106781 4.32978028e-17 0.707106781"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+              <geom type="mesh" mesh="vmesh_4" mass="0" rgba="0.95 0.45 0.07 1" pos="-1.784 -1.72001643e-16 -1.35" quat="4.32978028e-17 0.707106781 4.32978028e-17 0.707106781"  contype="0" conaffinity="0" group="1" />
+
+              <body name="link5" pos="0 0 -0" quat="0.707106781 0.707106781 0 0">
+                <joint name="joint5" type="hinge" axis="0 0 1" range="-2.13802833 2.13802833" />
+                <geom type="mesh" mesh="mesh_5" pos="-1.784 -1.35 -1.99005105e-17" quat="0.5 0.5 0.5 0.5"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+                <geom type="mesh" mesh="vmesh_5" mass="0" rgba="0.95 0.45 0.07 1" pos="-1.784 -1.35 -1.99005105e-17" quat="0.5 0.5 0.5 0.5"  contype="0" conaffinity="0" group="1" />
+
+                <body name="link6" pos="0 0.24 0" quat="4.32978028e-17 4.32978028e-17 0.707106781 0.707106781">
+                  <joint name="joint6" type="hinge" axis="0 0 1" range="-6.10865238 6.10865238" />
+                  <geom type="mesh" mesh="mesh_6" pos="1.784 8.9337984e-17 -1.59" quat="0.707106781 2.16489014e-17 -0.707106781 -2.16489014e-17"  contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+                  <geom type="mesh" mesh="vmesh_6" mass="0" rgba="0.95 0.45 0.07 1" pos="1.784 8.9337984e-17 -1.59" quat="0.707106781 2.16489014e-17 -0.707106781 -2.16489014e-17"  contype="0" conaffinity="0" group="1" />
+
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <equality>
+    <connect name="balancer_loop_close" site1="rod_pin" site2="arm_pin" solref="0.03 1" solimp="0.95 0.99 0.001" />
+  </equality>
+
+  <actuator>
+    <position name="act_joint1" joint="joint1" kp="2000" kv="1621.36117" />
+    <position name="act_joint2" joint="joint2" kp="2800" kv="2000.081064" />
+    <position name="act_joint3" joint="joint3" kp="800" kv="400.979781" />
+    <position name="act_joint4" joint="joint4" kp="60" kv="20.154188" />
+    <position name="act_joint5" joint="joint5" kp="40" kv="2.7795406" />
+    <position name="act_joint6" joint="joint6" kp="30" kv="2.24444165" />
+  </actuator>
+</mujoco>
