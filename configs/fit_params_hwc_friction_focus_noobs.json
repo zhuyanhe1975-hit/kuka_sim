@@ -1,0 +1,74 @@
+{
+  "python_env": "nerd_py310",
+  "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+  "xml_path": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_identified.xml",
+  "hwc_equivalent_json": "params/identified_hwc_tau_ff.json",
+  "preprocess_config_path": "configs/preprocess_noobs.json",
+  "random_seed": 20260220,
+  "sample_size": 3000,
+  "fit_target": "tau_meas_joint_side",
+  "target_weighting": {
+    "enabled": true,
+    "static_abs_qdot_max": 0.03,
+    "static_abs_qddot_max": 0.10,
+    "dynamic_abs_qddot_min": 1.00,
+    "static_weight": 2.5,
+    "dynamic_weight": 2.0,
+    "transition_weight": 1.0
+  },
+  "stages": {
+    "stage0_hwc_j2_static": {
+      "enabled": true,
+      "min_samples": 120,
+      "gain_min": 0.30,
+      "gain_max": 1.35
+    },
+    "stage1_friction": {
+      "enabled": true,
+      "use_low_acc_filter": true,
+      "abs_qddot_max": 0.8,
+      "fit_tau_c": [false, true, true, false, false, false],
+      "fit_b_viscous": [false, false, false, false, false, false]
+    },
+    "stage_low_speed_stribeck": {
+      "enabled": true,
+      "fit_tau_static": [false, true, true, false, false, false]
+    },
+    "stage2_reflected_inertia": {
+      "enabled": true,
+      "fit_b_viscous": [false, true, true, false, false, false],
+      "fit_motor_inertia": [false, true, true, false, false, false]
+    },
+    "stage3_j2_dynamic_refine": {
+      "enabled": false,
+      "min_samples": 100,
+      "hwc_gain_min": 0.20,
+      "hwc_gain_max": 1.35,
+      "j_ref_min": 10.0,
+      "j_ref_max": 420.0,
+      "b_min": 0.0,
+      "b_max": 2200.0,
+      "blend_alpha": 0.75
+    }
+  },
+  "param_bounds": {
+    "tau_c_min": [0.0, 50.0, 50.0, 0.0, 0.0, 0.0],
+    "tau_c_max": [1200.0, 2200.0, 2200.0, 500.0, 500.0, 500.0],
+    "b_viscous_min": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "b_viscous_max": [1200.0, 2200.0, 2200.0, 600.0, 600.0, 600.0],
+    "j_ref_min": [0.0, 10.0, 10.0, 0.0, 0.0, 0.0],
+    "j_ref_max": [500.0, 420.0, 380.0, 180.0, 180.0, 180.0],
+    "tau_static_max_factor": 2.2
+  },
+  "post_fine_tune": {
+    "enabled": true,
+    "hwc_gain_j2_scale": 1.0,
+    "motor_inertia_scale": [1.0, 0.5, 1.0, 1.0, 1.0, 1.0],
+    "tau_c_scale": [1.0, 1.0, 0.6, 1.0, 1.0, 1.0],
+    "tau_static_scale": [1.0, 1.0, 0.8, 1.0, 1.0, 1.0]
+  },
+  "outputs": {
+    "param_snapshot_json": "params/identified_params_hwc_friction_focus_noobs.json",
+    "report_md": "reports/param_fit_hwc_friction_focus_noobs_report.md"
+  }
+}

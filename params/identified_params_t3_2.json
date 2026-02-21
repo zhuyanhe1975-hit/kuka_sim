@@ -1,0 +1,246 @@
+{
+  "config_path": "/home/yhzhu/Industrial Robot/kuka/configs/fit_params_t3_2.json",
+  "xml_path": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_identified.xml",
+  "random_seed": 20260220,
+  "num_total_steps": 1090572,
+  "num_fit_steps": 3000,
+  "sample_indices_preview": [
+    682,
+    946,
+    1191,
+    1459,
+    2000,
+    2220,
+    2478,
+    2682,
+    2803,
+    3416,
+    3572,
+    3793,
+    4062,
+    4423,
+    4497,
+    4898,
+    6098,
+    6736,
+    8257,
+    8544
+  ],
+  "metrics": {
+    "rmse_joint_before_fit": 768.6175169716361,
+    "rmse_joint_after_fit": 734.4419799391482,
+    "rmse_joint_after_obs_layer": 227.1139997176582,
+    "weighted_rmse_joint_before_fit": 813.1703967050781,
+    "weighted_rmse_joint_after_fit": 779.4714569801846,
+    "weighted_rmse_joint_after_obs_layer": 243.30571714910693
+  },
+  "target_weighting": {
+    "enabled": true,
+    "segment_counts": {
+      "static": 4063,
+      "dynamic": 569,
+      "transition": 13368
+    },
+    "thresholds": {
+      "static_abs_qdot_max": 0.03,
+      "static_abs_qddot_max": 0.1,
+      "dynamic_abs_qddot_min": 1.0
+    },
+    "weights_cfg": {
+      "static_weight": 2.5,
+      "dynamic_weight": 2.0,
+      "transition_weight": 1.0
+    }
+  },
+  "stage_info": {
+    "stage1_friction": {
+      "applied": true,
+      "fit_tau_c_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "fit_b_viscous_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "use_low_acc_filter": true,
+      "abs_qddot_max": 0.8
+    },
+    "stage2_reflected_inertia": {
+      "applied": true,
+      "fit_motor_inertia_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "observation_layer": {
+    "enabled": true,
+    "scale": [
+      1.0129529917349318,
+      0.9703118031778887,
+      1.07227104040456,
+      0.9927571284270567,
+      0.9360480026782315,
+      0.9985810397493443
+    ],
+    "bias_nm": [
+      -8.207027634666648,
+      -1159.8832602724156,
+      -1332.4221825021723,
+      -8.048971892706923,
+      -112.29159341215954,
+      2.0454178039154347
+    ],
+    "delay_steps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_joint": [
+      {
+        "joint_index_1based": 1,
+        "scale": 1.0129529917349318,
+        "bias_nm": -8.207027634666648,
+        "delay_steps": 0,
+        "weighted_rmse_after_obs": 147.62796903229668,
+        "fit_scale": true,
+        "fit_bias": true,
+        "fit_delay_steps": true
+      },
+      {
+        "joint_index_1based": 2,
+        "scale": 0.9703118031778887,
+        "bias_nm": -1159.8832602724156,
+        "delay_steps": 0,
+        "weighted_rmse_after_obs": 390.28478333327035,
+        "fit_scale": true,
+        "fit_bias": true,
+        "fit_delay_steps": true
+      },
+      {
+        "joint_index_1based": 3,
+        "scale": 1.07227104040456,
+        "bias_nm": -1332.4221825021723,
+        "delay_steps": 0,
+        "weighted_rmse_after_obs": 386.404075772371,
+        "fit_scale": true,
+        "fit_bias": true,
+        "fit_delay_steps": true
+      },
+      {
+        "joint_index_1based": 4,
+        "scale": 0.9927571284270567,
+        "bias_nm": -8.048971892706923,
+        "delay_steps": 0,
+        "weighted_rmse_after_obs": 47.187541414596176,
+        "fit_scale": true,
+        "fit_bias": true,
+        "fit_delay_steps": true
+      },
+      {
+        "joint_index_1based": 5,
+        "scale": 0.9360480026782315,
+        "bias_nm": -112.29159341215954,
+        "delay_steps": 0,
+        "weighted_rmse_after_obs": 87.2818458757973,
+        "fit_scale": true,
+        "fit_bias": true,
+        "fit_delay_steps": true
+      },
+      {
+        "joint_index_1based": 6,
+        "scale": 0.9985810397493443,
+        "bias_nm": 2.0454178039154347,
+        "delay_steps": 0,
+        "weighted_rmse_after_obs": 61.11594681021734,
+        "fit_scale": true,
+        "fit_bias": true,
+        "fit_delay_steps": true
+      }
+    ]
+  },
+  "friction_params": {
+    "tau_c": [
+      169.4370536568322,
+      165.09459619954401,
+      185.3152387611942,
+      58.68060144323783,
+      67.1529444710805,
+      54.68557000627496
+    ],
+    "b_viscous": [
+      689.5098747810192,
+      1035.7046319913002,
+      511.08023534572624,
+      41.69658218852905,
+      78.82201800741923,
+      116.62346437608993
+    ],
+    "sign_smooth": [
+      80.0,
+      80.0,
+      80.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "tau_static": [
+      10.0,
+      12.0,
+      11.0,
+      3.5,
+      3.0,
+      2.5
+    ],
+    "v_stribeck": [
+      0.08,
+      0.08,
+      0.08,
+      0.12,
+      0.12,
+      0.12
+    ]
+  },
+  "drivetrain_params": {
+    "gear_ratio": [
+      120.0,
+      140.0,
+      140.0,
+      90.0,
+      90.0,
+      80.0
+    ],
+    "efficiency": [
+      0.9,
+      0.9,
+      0.9,
+      0.85,
+      0.85,
+      0.85
+    ],
+    "motor_inertia": [
+      0.0011990517756260322,
+      0.0,
+      0.005486210541332634,
+      0.005486476737295771,
+      0.01872091619570172,
+      0.004575811641459848
+    ]
+  }
+}

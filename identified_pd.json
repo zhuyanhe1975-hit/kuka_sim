@@ -1,0 +1,119 @@
+{
+  "config_path": "/home/yhzhu/Industrial Robot/kuka/configs/pd_identification.json",
+  "model_type": "pd",
+  "dt_seconds": 0.0040000000000000036,
+  "train_files": [
+    "recording_2021_12_15_20H_29M.mat",
+    "recording_2021_12_15_20H_38M.mat",
+    "recording_2021_12_15_20H_45M.mat",
+    "recording_2021_12_15_21H_11M.mat",
+    "recording_2021_12_15_21H_32M.mat",
+    "recording_2021_12_15_21H_3M.mat",
+    "recording_2021_12_15_21H_41M.mat",
+    "recording_2021_12_15_21H_54M.mat",
+    "recording_2021_12_15_22H_10M.mat"
+  ],
+  "test_files": [
+    "recording_2021_12_15_22H_41M.mat",
+    "recording_2021_12_15_22H_50M.mat",
+    "recording_2021_12_15_22H_58M.mat"
+  ],
+  "joint_results": [
+    {
+      "joint_index_1based": 1,
+      "best_lag_samples": 1,
+      "best_lag_seconds": 0.0040000000000000036,
+      "kp_Nm_per_rad": -218.56529450000426,
+      "kd_Nm_per_rad_per_s": 11.675387851720906,
+      "ki_Nm_per_rad_s": 0.0,
+      "bias_Nm": 0.0003592663957069854,
+      "train_r2": 0.41405431371281876,
+      "train_nrmse": 0.7654708918614614,
+      "test_r2": 0.39036395297978554,
+      "test_nrmse": 0.7807919358063418,
+      "num_train": 817928,
+      "num_test": 272642
+    },
+    {
+      "joint_index_1based": 2,
+      "best_lag_samples": 0,
+      "best_lag_seconds": 0.0,
+      "kp_Nm_per_rad": 564.4416235598425,
+      "kd_Nm_per_rad_per_s": 1.333761936296505,
+      "ki_Nm_per_rad_s": 0.0,
+      "bias_Nm": -0.02950038442665253,
+      "train_r2": 0.9877908554292771,
+      "train_nrmse": 0.11049499794435406,
+      "test_r2": 0.9833791570915832,
+      "test_nrmse": 0.12892184806469684,
+      "num_train": 817929,
+      "num_test": 272643
+    },
+    {
+      "joint_index_1based": 3,
+      "best_lag_samples": 3,
+      "best_lag_seconds": 0.01200000000000001,
+      "kp_Nm_per_rad": 599.1130125627925,
+      "kd_Nm_per_rad_per_s": -25.289489556560216,
+      "ki_Nm_per_rad_s": 0.0,
+      "bias_Nm": 0.07558825492688194,
+      "train_r2": 0.947326219069216,
+      "train_nrmse": 0.22950769253073855,
+      "test_r2": 0.9265145047890688,
+      "test_nrmse": 0.27108208205436823,
+      "num_train": 817926,
+      "num_test": 272640
+    },
+    {
+      "joint_index_1based": 4,
+      "best_lag_samples": 3,
+      "best_lag_seconds": 0.01200000000000001,
+      "kp_Nm_per_rad": -253.32232317608774,
+      "kd_Nm_per_rad_per_s": -7.062097108470789,
+      "ki_Nm_per_rad_s": 0.0,
+      "bias_Nm": -0.04166362463118877,
+      "train_r2": 0.12422154480881165,
+      "train_nrmse": 0.9358303559893686,
+      "test_r2": 0.10557826673675708,
+      "test_nrmse": 0.9457387235718134,
+      "num_train": 817926,
+      "num_test": 272640
+    },
+    {
+      "joint_index_1based": 5,
+      "best_lag_samples": 3,
+      "best_lag_seconds": 0.01200000000000001,
+      "kp_Nm_per_rad": 545.8421428371124,
+      "kd_Nm_per_rad_per_s": -187.90990245718086,
+      "ki_Nm_per_rad_s": 0.0,
+      "bias_Nm": -0.42444900573513644,
+      "train_r2": 0.37772675376268094,
+      "train_nrmse": 0.7888429794561902,
+      "test_r2": 0.2562498354756797,
+      "test_nrmse": 0.8624095109194472,
+      "num_train": 817926,
+      "num_test": 272640
+    },
+    {
+      "joint_index_1based": 6,
+      "best_lag_samples": 3,
+      "best_lag_seconds": 0.01200000000000001,
+      "kp_Nm_per_rad": -748.190970635947,
+      "kd_Nm_per_rad_per_s": 7.144894961006404,
+      "ki_Nm_per_rad_s": 0.0,
+      "bias_Nm": 0.0012763881540508205,
+      "train_r2": 0.9822585934256548,
+      "train_nrmse": 0.13319687148857975,
+      "test_r2": 0.9842900192114457,
+      "test_nrmse": 0.12533946221583345,
+      "num_train": 817926,
+      "num_test": 272640
+    }
+  ],
+  "avg_metrics": {
+    "train_r2": 0.6388963800347432,
+    "train_nrmse": 0.4938906315451155,
+    "test_r2": 0.6077292893807199,
+    "test_nrmse": 0.5190472604387502
+  }
+}

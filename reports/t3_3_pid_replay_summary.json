@@ -1,0 +1,188 @@
+{
+  "config": {
+    "python_env": "nerd_py310",
+    "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+    "pid_params_json": "identified_pd_from_raw.json",
+    "split": {
+      "policy": "sorted_files_tail_as_test",
+      "num_test_files": 3
+    },
+    "outputs": {
+      "report_md": "reports/t3_3_pid_replay_report.md",
+      "summary_json": "reports/t3_3_pid_replay_summary.json"
+    }
+  },
+  "num_total_files": 12,
+  "train_files": [
+    "recording_2021_12_15_20H_29M.mat",
+    "recording_2021_12_15_20H_38M.mat",
+    "recording_2021_12_15_20H_45M.mat",
+    "recording_2021_12_15_21H_11M.mat",
+    "recording_2021_12_15_21H_32M.mat",
+    "recording_2021_12_15_21H_3M.mat",
+    "recording_2021_12_15_21H_41M.mat",
+    "recording_2021_12_15_21H_54M.mat",
+    "recording_2021_12_15_22H_10M.mat"
+  ],
+  "test_files": [
+    "recording_2021_12_15_22H_41M.mat",
+    "recording_2021_12_15_22H_50M.mat",
+    "recording_2021_12_15_22H_58M.mat"
+  ],
+  "metrics": {
+    "avg_r2_test": 0.6063217130912665,
+    "avg_nrmse_test": 0.5190773614696883,
+    "tau_fb_path_consistency_max_abs": 20.928323384927353
+  },
+  "per_joint_summary_test": [
+    {
+      "joint_index_1based": 1,
+      "avg_r2": 0.3967416338984983,
+      "avg_nrmse": 0.7727249907296884
+    },
+    {
+      "joint_index_1based": 2,
+      "avg_r2": 0.9832083786806559,
+      "avg_nrmse": 0.129369335878594
+    },
+    {
+      "joint_index_1based": 3,
+      "avg_r2": 0.9242525436707155,
+      "avg_nrmse": 0.2714242365116466
+    },
+    {
+      "joint_index_1based": 4,
+      "avg_r2": 0.10258569842674754,
+      "avg_nrmse": 0.9468583367810348
+    },
+    {
+      "joint_index_1based": 5,
+      "avg_r2": 0.24778635523226142,
+      "avg_nrmse": 0.8661702391326753
+    },
+    {
+      "joint_index_1based": 6,
+      "avg_r2": 0.9833556686387205,
+      "avg_nrmse": 0.12791702978449068
+    }
+  ],
+  "per_file_test": [
+    {
+      "file": "recording_2021_12_15_22H_41M.mat",
+      "dt_seconds": 0.0040000000000000036,
+      "per_joint": [
+        {
+          "joint_index_1based": 1,
+          "r2": 0.49874378554215304,
+          "nrmse": 0.707994501714418
+        },
+        {
+          "joint_index_1based": 2,
+          "r2": 0.9839351369595061,
+          "nrmse": 0.1267472407608697
+        },
+        {
+          "joint_index_1based": 3,
+          "r2": 0.8958909755013338,
+          "nrmse": 0.322659300964138
+        },
+        {
+          "joint_index_1based": 4,
+          "r2": 0.142242205198022,
+          "nrmse": 0.9261521445216104
+        },
+        {
+          "joint_index_1based": 5,
+          "r2": 0.1373018800531769,
+          "nrmse": 0.9288154391195395
+        },
+        {
+          "joint_index_1based": 6,
+          "r2": 0.9891098722937485,
+          "nrmse": 0.10435577466652952
+        }
+      ],
+      "avg_r2": 0.6078706425913233,
+      "avg_nrmse": 0.5194540669578509,
+      "tau_fb_path_consistency_max_abs": 20.928323384927353
+    },
+    {
+      "file": "recording_2021_12_15_22H_50M.mat",
+      "dt_seconds": 0.0040000000000000036,
+      "per_joint": [
+        {
+          "joint_index_1based": 1,
+          "r2": 0.2200932839346511,
+          "nrmse": 0.8831232734252614
+        },
+        {
+          "joint_index_1based": 2,
+          "r2": 0.9805420886835852,
+          "nrmse": 0.13949161736970006
+        },
+        {
+          "joint_index_1based": 3,
+          "r2": 0.95507381619961,
+          "nrmse": 0.21195797649626238
+        },
+        {
+          "joint_index_1based": 4,
+          "r2": 0.022557211398730237,
+          "nrmse": 0.9886570631929303
+        },
+        {
+          "joint_index_1based": 5,
+          "r2": 0.304546640457375,
+          "nrmse": 0.8339384626833234
+        },
+        {
+          "joint_index_1based": 6,
+          "r2": 0.9797943208096699,
+          "nrmse": 0.14214668195329122
+        }
+      ],
+      "avg_r2": 0.577101226913937,
+      "avg_nrmse": 0.5332191791867948,
+      "tau_fb_path_consistency_max_abs": 18.594412725418806
+    },
+    {
+      "file": "recording_2021_12_15_22H_58M.mat",
+      "dt_seconds": 0.0040000000000000036,
+      "per_joint": [
+        {
+          "joint_index_1based": 1,
+          "r2": 0.47138783221869074,
+          "nrmse": 0.7270571970493858
+        },
+        {
+          "joint_index_1based": 2,
+          "r2": 0.9851479103988763,
+          "nrmse": 0.12186914950521219
+        },
+        {
+          "joint_index_1based": 3,
+          "r2": 0.9217928393112027,
+          "nrmse": 0.2796554320745394
+        },
+        {
+          "joint_index_1based": 4,
+          "r2": 0.1429576786834904,
+          "nrmse": 0.925765802628564
+        },
+        {
+          "joint_index_1based": 5,
+          "r2": 0.3015105451862323,
+          "nrmse": 0.8357568155951632
+        },
+        {
+          "joint_index_1based": 6,
+          "r2": 0.9811628128127433,
+          "nrmse": 0.13724863273365126
+        }
+      ],
+      "avg_r2": 0.6339932697685392,
+      "avg_nrmse": 0.5045588382644194,
+      "tau_fb_path_consistency_max_abs": 18.604003065265715
+    }
+  ]
+}

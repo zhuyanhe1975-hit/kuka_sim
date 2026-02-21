@@ -1,0 +1,451 @@
+{
+  "preprocess_config_path": "/home/yhzhu/Industrial Robot/kuka/configs/preprocess_noobs.json",
+  "preprocess_config_sha256": "8a53f5b146b23ea2e63cc0cabee2592a01631f7cd9575a065acad3c2372b3e56",
+  "test_files": [
+    "recording_2021_12_15_22H_41M.mat",
+    "recording_2021_12_15_22H_50M.mat",
+    "recording_2021_12_15_22H_58M.mat"
+  ],
+  "nan_repaired_total": 0,
+  "outliers_clipped_total": 127,
+  "outlier_ratio": 3.881755017856073e-05,
+  "qddot_noise_amplification": {
+    "mean": 1.9985128793773193,
+    "p95": 6.08429883718251,
+    "max": 6.373406183563865
+  },
+  "joint_rows": [
+    {
+      "joint_index_1based": 1,
+      "signal": "qdot",
+      "rms_before": 0.20384791789518344,
+      "rms_after": 0.20384219269289522,
+      "dominant_freq_before_hz": 0.1430442006580032,
+      "dominant_freq_after_hz": 0.1430442006580032
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "qdot",
+      "rms_before": 0.08386703420572342,
+      "rms_after": 0.08386541015623537,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "qdot",
+      "rms_before": 0.1977817778566485,
+      "rms_after": 0.19777871310150044,
+      "dominant_freq_before_hz": 0.12103740055677192,
+      "dominant_freq_after_hz": 0.12103740055677192
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "qdot",
+      "rms_before": 0.3315466709492795,
+      "rms_after": 0.3315465627140432,
+      "dominant_freq_before_hz": 0.11553570053146411,
+      "dominant_freq_after_hz": 0.11553570053146411
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "qdot",
+      "rms_before": 0.2395287848376271,
+      "rms_after": 0.2395286347694988,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "qdot",
+      "rms_before": 0.3912609284523237,
+      "rms_after": 0.39126077773816065,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "tau_meas",
+      "rms_before": 2.8199951698191894,
+      "rms_after": 2.770619468686307,
+      "dominant_freq_before_hz": 0.1430442006580032,
+      "dominant_freq_after_hz": 0.1430442006580032
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "tau_meas",
+      "rms_before": 7.918231184535137,
+      "rms_after": 7.912825963466283,
+      "dominant_freq_before_hz": 0.033010200151846886,
+      "dominant_freq_after_hz": 0.033010200151846886
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "tau_meas",
+      "rms_before": 10.67885637922149,
+      "rms_after": 10.665205207292676,
+      "dominant_freq_before_hz": 0.12103740055677192,
+      "dominant_freq_after_hz": 0.12103740055677192
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "tau_meas",
+      "rms_before": 1.0450552552912267,
+      "rms_after": 1.0443358829069345,
+      "dominant_freq_before_hz": 0.11553570053146411,
+      "dominant_freq_after_hz": 0.11553570053146411
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "tau_meas",
+      "rms_before": 2.1831484485686063,
+      "rms_after": 2.182746268317747,
+      "dominant_freq_before_hz": 0.016505100075923443,
+      "dominant_freq_after_hz": 0.016505100075923443
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "tau_meas",
+      "rms_before": 1.4473920805468856,
+      "rms_after": 1.4469645585999262,
+      "dominant_freq_before_hz": 0.10453230048084848,
+      "dominant_freq_after_hz": 0.10453230048084848
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "qddot",
+      "rms_before": 0.4799548201042973,
+      "rms_after": 0.3300367459714018,
+      "dominant_freq_before_hz": 0.1430442006580032,
+      "dominant_freq_after_hz": 0.1430442006580032
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "qddot",
+      "rms_before": 0.5169665612245912,
+      "rms_after": 0.5059834928728079,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "qddot",
+      "rms_before": 0.4577635510726749,
+      "rms_after": 0.3856713110513088,
+      "dominant_freq_before_hz": 0.12103740055677192,
+      "dominant_freq_after_hz": 0.12103740055677192
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "qddot",
+      "rms_before": 0.25498575413750996,
+      "rms_after": 0.2496547624029439,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "qddot",
+      "rms_before": 0.19496346435310472,
+      "rms_after": 0.18778734467590072,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "qddot",
+      "rms_before": 0.2953862585610033,
+      "rms_after": 0.2871779178121793,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "qdot",
+      "rms_before": 0.19995948522129173,
+      "rms_after": 0.19995337228197976,
+      "dominant_freq_before_hz": 0.12653910058207973,
+      "dominant_freq_after_hz": 0.12653910058207973
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "qdot",
+      "rms_before": 0.09112578168023472,
+      "rms_after": 0.0910872229425526,
+      "dominant_freq_before_hz": 0.1100340005061563,
+      "dominant_freq_after_hz": 0.1100340005061563
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "qdot",
+      "rms_before": 0.1418412521873755,
+      "rms_after": 0.1418399314497072,
+      "dominant_freq_before_hz": 0.12653910058207973,
+      "dominant_freq_after_hz": 0.12653910058207973
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "qdot",
+      "rms_before": 0.3361078138962474,
+      "rms_after": 0.33610772085144325,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "qdot",
+      "rms_before": 0.259265425222719,
+      "rms_after": 0.2592652805477904,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "qdot",
+      "rms_before": 0.3293497843202465,
+      "rms_after": 0.32934961836033755,
+      "dominant_freq_before_hz": 0.12103740055677192,
+      "dominant_freq_after_hz": 0.12103740055677192
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "tau_meas",
+      "rms_before": 2.7690800314454056,
+      "rms_after": 2.7204507615525633,
+      "dominant_freq_before_hz": 0.12653910058207973,
+      "dominant_freq_after_hz": 0.12653910058207973
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "tau_meas",
+      "rms_before": 7.604077437383697,
+      "rms_after": 7.596533300140058,
+      "dominant_freq_before_hz": 0.016505100075923443,
+      "dominant_freq_after_hz": 0.016505100075923443
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "tau_meas",
+      "rms_before": 10.310713205292885,
+      "rms_after": 10.3013070456836,
+      "dominant_freq_before_hz": 0.033010200151846886,
+      "dominant_freq_after_hz": 0.033010200151846886
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "tau_meas",
+      "rms_before": 1.1172479628251275,
+      "rms_after": 1.1166718357821528,
+      "dominant_freq_before_hz": 0.09903060045554067,
+      "dominant_freq_after_hz": 0.09903060045554067
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "tau_meas",
+      "rms_before": 1.7824937179478784,
+      "rms_after": 1.7819808693559673,
+      "dominant_freq_before_hz": 0.09352890043023285,
+      "dominant_freq_after_hz": 0.09352890043023285
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "tau_meas",
+      "rms_before": 1.3276448467632351,
+      "rms_after": 1.327264242438707,
+      "dominant_freq_before_hz": 0.12103740055677192,
+      "dominant_freq_after_hz": 0.12103740055677192
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "qddot",
+      "rms_before": 0.47561341179553757,
+      "rms_after": 0.30783924375518357,
+      "dominant_freq_before_hz": 0.12653910058207973,
+      "dominant_freq_after_hz": 0.12653910058207973
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "qddot",
+      "rms_before": 0.6107075256176974,
+      "rms_after": 0.580535869945725,
+      "dominant_freq_before_hz": 0.1100340005061563,
+      "dominant_freq_after_hz": 0.1100340005061563
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "qddot",
+      "rms_before": 0.3107049495098734,
+      "rms_after": 0.28557940438116236,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "qddot",
+      "rms_before": 0.2609229073536363,
+      "rms_after": 0.25613093935836734,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "qddot",
+      "rms_before": 0.20189400989369632,
+      "rms_after": 0.193926667592227,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "qddot",
+      "rms_before": 0.26233738975057413,
+      "rms_after": 0.2532435431168344,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "qdot",
+      "rms_before": 0.1970715235614047,
+      "rms_after": 0.1970665744012507,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "qdot",
+      "rms_before": 0.08095782543413706,
+      "rms_after": 0.08095645350233227,
+      "dominant_freq_before_hz": 0.13204080060738754,
+      "dominant_freq_after_hz": 0.13204080060738754
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "qdot",
+      "rms_before": 0.19284807986385052,
+      "rms_after": 0.19284484727076037,
+      "dominant_freq_before_hz": 0.09903060045554067,
+      "dominant_freq_after_hz": 0.09903060045554067
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "qdot",
+      "rms_before": 0.31784414559332913,
+      "rms_after": 0.3178440462882914,
+      "dominant_freq_before_hz": 0.1430442006580032,
+      "dominant_freq_after_hz": 0.1430442006580032
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "qdot",
+      "rms_before": 0.2040252103440911,
+      "rms_after": 0.2040250509014295,
+      "dominant_freq_before_hz": 0.1100340005061563,
+      "dominant_freq_after_hz": 0.1100340005061563
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "qdot",
+      "rms_before": 0.3316086628971445,
+      "rms_after": 0.33160849435886863,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "tau_meas",
+      "rms_before": 2.7455967945538586,
+      "rms_after": 2.6976981509410223,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "tau_meas",
+      "rms_before": 7.262004200407647,
+      "rms_after": 7.256622313748028,
+      "dominant_freq_before_hz": 0.016505100075923443,
+      "dominant_freq_after_hz": 0.016505100075923443
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "tau_meas",
+      "rms_before": 10.521823499025718,
+      "rms_after": 10.509025414163027,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "tau_meas",
+      "rms_before": 0.9793700425069007,
+      "rms_after": 0.9786851594021185,
+      "dominant_freq_before_hz": 0.08252550037961723,
+      "dominant_freq_after_hz": 0.08252550037961723
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "tau_meas",
+      "rms_before": 2.070157863719589,
+      "rms_after": 2.069785379788933,
+      "dominant_freq_before_hz": 0.033010200151846886,
+      "dominant_freq_after_hz": 0.033010200151846886
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "tau_meas",
+      "rms_before": 1.3186919192499331,
+      "rms_after": 1.3182964372611892,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    },
+    {
+      "joint_index_1based": 1,
+      "signal": "qddot",
+      "rms_before": 0.45807533843441717,
+      "rms_after": 0.3294909133711442,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    },
+    {
+      "joint_index_1based": 2,
+      "signal": "qddot",
+      "rms_before": 0.48927563423166853,
+      "rms_after": 0.4798983259965853,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 3,
+      "signal": "qddot",
+      "rms_before": 0.4498370780003814,
+      "rms_after": 0.3723353434867208,
+      "dominant_freq_before_hz": 0.148545900683311,
+      "dominant_freq_after_hz": 0.148545900683311
+    },
+    {
+      "joint_index_1based": 4,
+      "signal": "qddot",
+      "rms_before": 0.2423885836028876,
+      "rms_after": 0.23707350398182372,
+      "dominant_freq_before_hz": 0.1430442006580032,
+      "dominant_freq_after_hz": 0.1430442006580032
+    },
+    {
+      "joint_index_1based": 5,
+      "signal": "qddot",
+      "rms_before": 0.16869654442773013,
+      "rms_after": 0.1609024832820186,
+      "dominant_freq_before_hz": 0.1430442006580032,
+      "dominant_freq_after_hz": 0.1430442006580032
+    },
+    {
+      "joint_index_1based": 6,
+      "signal": "qddot",
+      "rms_before": 0.2834840040916058,
+      "rms_after": 0.275060450996114,
+      "dominant_freq_before_hz": 0.13754250063269538,
+      "dominant_freq_after_hz": 0.13754250063269538
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "config_path": "configs/fit_params_hwc_friction_focus_noobs.json",
+  "xml_path": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_identified.xml",
+  "random_seed": 20260220,
+  "num_total_steps": 1090572,
+  "num_fit_steps": 3000,
+  "sample_indices_preview": [
+    682,
+    946,
+    1191,
+    1459,
+    2000,
+    2220,
+    2478,
+    2682,
+    2803,
+    3416,
+    3572,
+    3793,
+    4062,
+    4423,
+    4497,
+    4898,
+    6098,
+    6736,
+    8257,
+    8544
+  ],
+  "metrics": {
+    "rmse_joint_before_fit": 481.2782653280596,
+    "rmse_joint_after_fit": 427.273016321697,
+    "weighted_rmse_joint_before_fit": 517.384827333022,
+    "weighted_rmse_joint_after_fit": 461.2205183551883
+  },
+  "segment_metrics": {
+    "static": {
+      "num_samples": 4368,
+      "rmse_before": 524.281592342865,
+      "rmse_after": 514.9394839099307
+    },
+    "low_speed": {
+      "num_samples": 5939,
+      "rmse_before": 420.78305933176546,
+      "rmse_after": 394.20119313780805
+    },
+    "dynamic": {
+      "num_samples": 340,
+      "rmse_before": 1427.6599797112212,
+      "rmse_after": 893.8827336214996
+    },
+    "transition": {
+      "num_samples": 7353,
+      "rmse_before": 408.0214212553928,
+      "rmse_after": 356.27540934531754
+    }
+  },
+  "joint_metrics": [
+    {
+      "joint_index_1based": 1,
+      "rmse_before": 321.0000454089066,
+      "rmse_after": 321.0000454089066,
+      "nrmse_before": 0.9864351038762795,
+      "nrmse_after": 0.9864351038762795
+    },
+    {
+      "joint_index_1based": 2,
+      "rmse_before": 817.3032902316925,
+      "rmse_after": 663.0063864456112,
+      "nrmse_before": 1.8372144585976307,
+      "nrmse_after": 1.490370752055993
+    },
+    {
+      "joint_index_1based": 3,
+      "rmse_before": 765.9827024129122,
+      "rmse_after": 721.6214180222211,
+      "nrmse_before": 1.6808531106702604,
+      "nrmse_after": 1.58350782777218
+    },
+    {
+      "joint_index_1based": 4,
+      "rmse_before": 73.76406311367283,
+      "rmse_after": 73.76406311367283,
+      "nrmse_before": 0.9457902135292895,
+      "nrmse_after": 0.9457902135292895
+    },
+    {
+      "joint_index_1based": 5,
+      "rmse_before": 133.2112787442205,
+      "rmse_after": 133.2112787442205,
+      "nrmse_before": 1.2475468021725187,
+      "nrmse_after": 1.2475468021725187
+    },
+    {
+      "joint_index_1based": 6,
+      "rmse_before": 93.97357341056151,
+      "rmse_after": 93.97357341056151,
+      "nrmse_before": 0.9787074382675912,
+      "nrmse_after": 0.9787074382675912
+    }
+  ],
+  "target_weighting": {
+    "enabled": true,
+    "segment_counts": {
+      "static": 4368,
+      "dynamic": 340,
+      "transition": 13292
+    },
+    "thresholds": {
+      "static_abs_qdot_max": 0.03,
+      "static_abs_qddot_max": 0.1,
+      "dynamic_abs_qddot_min": 1.0
+    },
+    "weights_cfg": {
+      "static_weight": 2.5,
+      "dynamic_weight": 2.0,
+      "transition_weight": 1.0
+    }
+  },
+  "preprocess": {
+    "version": "preprocess_noobs_v1",
+    "enabled": true,
+    "fs_hz": 10.0,
+    "cutoff_hz": 2.0,
+    "order": 4,
+    "filter_q": false,
+    "filter_qdot": true,
+    "filter_tau_meas": true,
+    "qddot_from_filtered_qdot": true,
+    "outlier_clip_sigma": 6.0,
+    "repair_nan": true,
+    "nan_repaired_qdot": 0,
+    "nan_repaired_tau": 0,
+    "outliers_clipped_qdot": 24,
+    "outliers_clipped_tau": 0,
+    "dt_seconds_used": 0.0039999999999054126
+  },
+  "repro_signature": {
+    "config_sha256": "d9a3ede4860479d88c860445a57ae779a7856112818d5f77f9ece447aae07ee0",
+    "preprocess_config_path": "/home/yhzhu/Industrial Robot/kuka/configs/preprocess_noobs.json",
+    "preprocess_config_sha256": "8a53f5b146b23ea2e63cc0cabee2592a01631f7cd9575a065acad3c2372b3e56",
+    "sample_split_sha256": "31d5a9a0b077899e4824594eb610ab58c88f64d6a1378677c201ad22977ef28f"
+  },
+  "stage_info": {
+    "stage0_hwc_j2_static": {
+      "enabled": true,
+      "hwc_gain_j2": 0.3
+    },
+    "stage_static": {
+      "applied": true,
+      "fit_tau_c_mask": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "stage_low_speed_stribeck": {
+      "applied": true,
+      "fit_tau_static_mask": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "stage_dynamic": {
+      "applied": true,
+      "fit_b_viscous_mask": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "fit_motor_inertia_mask": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "post_fine_tune": {
+      "enabled": true,
+      "hwc_gain_j2_scale": 1.0,
+      "motor_inertia_scale": [
+        1.0,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tau_c_scale": [
+        1.0,
+        1.0,
+        0.6,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "tau_static_scale": [
+        1.0,
+        1.0,
+        0.8,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "hwc_gain_j2": 0.3,
+  "friction_params": {
+    "tau_c": [
+      8.0,
+      253.1307043020339,
+      218.05749615025633,
+      3.0,
+      2.5,
+      2.0
+    ],
+    "b_viscous": [
+      1.0,
+      294.1160430838792,
+      292.2254196383464,
+      0.3,
+      0.25,
+      0.2
+    ],
+    "sign_smooth": [
+      80.0,
+      80.0,
+      80.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "tau_static": [
+      10.0,
+      253.1307043020339,
+      290.7433282003418,
+      3.5,
+      3.0,
+      2.5
+    ],
+    "v_stribeck": [
+      0.08,
+      0.08,
+      0.08,
+      0.12,
+      0.12,
+      0.12
+    ]
+  },
+  "drivetrain_params": {
+    "gear_ratio": [
+      120.0,
+      140.0,
+      140.0,
+      90.0,
+      90.0,
+      80.0
+    ],
+    "efficiency": [
+      0.9,
+      0.9,
+      0.9,
+      0.85,
+      0.85,
+      0.85
+    ],
+    "motor_inertia": [
+      0.02,
+      0.00025510204081632655,
+      0.012819214582930807,
+      0.005,
+      0.005,
+      0.005
+    ]
+  }
+}

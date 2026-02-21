@@ -1,0 +1,96 @@
+{
+  "config_path": "/home/yhzhu/Industrial Robot/kuka/configs/residual_noobs_transformer.json",
+  "model_path": "params/residual_transformer_noobs.pt",
+  "metrics": {
+    "best_valid_loss": 0.2994739165608312,
+    "best_epoch": 4,
+    "num_epochs_ran": 9
+  },
+  "dataset": {
+    "raw_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+    "num_files_total": 12,
+    "num_files_train": 7,
+    "num_files_valid": 2,
+    "num_samples_train": 318031,
+    "num_samples_valid": 90866,
+    "feature_dim": 54,
+    "window_length": 16,
+    "stride": 2,
+    "train_files": [
+      "recording_2021_12_15_20H_29M.mat",
+      "recording_2021_12_15_20H_38M.mat",
+      "recording_2021_12_15_20H_45M.mat",
+      "recording_2021_12_15_21H_11M.mat",
+      "recording_2021_12_15_21H_32M.mat",
+      "recording_2021_12_15_21H_3M.mat",
+      "recording_2021_12_15_21H_41M.mat"
+    ],
+    "valid_files": [
+      "recording_2021_12_15_21H_54M.mat",
+      "recording_2021_12_15_22H_10M.mat"
+    ],
+    "test_files": [
+      "recording_2021_12_15_22H_41M.mat",
+      "recording_2021_12_15_22H_50M.mat",
+      "recording_2021_12_15_22H_58M.mat"
+    ],
+    "segment_names": [
+      "static",
+      "low_speed",
+      "dynamic",
+      "transition"
+    ]
+  },
+  "history_tail": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5153480395854526,
+      "valid_loss": 0.3625754084595492
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.31671850611054886,
+      "valid_loss": 0.3422642033389756
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2834146058281295,
+      "valid_loss": 0.3492892421362266
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.26451351853838295,
+      "valid_loss": 0.2994739165608312
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.251689243393374,
+      "valid_loss": 0.4187383952275128
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.24270568830009823,
+      "valid_loss": 0.3225780217370517
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.23377695618525496,
+      "valid_loss": 0.3332616155521131
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.22796577249960082,
+      "valid_loss": 0.3218458889235913
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2200807147357412,
+      "valid_loss": 0.3441153335109563
+    }
+  ],
+  "repro_signature": {
+    "config_sha256": "9fefabf469bbc6bccc098146375b176a7696380433f75c553592e6b065344157",
+    "preprocess_config_sha256": "8a53f5b146b23ea2e63cc0cabee2592a01631f7cd9575a065acad3c2372b3e56",
+    "model_sha256": "31b95ff55ee16ecdd7aa91630daec53ac8e1bffb38911004cec957cb9dec4bae"
+  }
+}

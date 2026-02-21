@@ -1,0 +1,44 @@
+{
+  "python_env": "nerd_py310",
+  "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+  "xml_path_for_gravity": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_identified.xml",
+  "static_selection": {
+    "abs_qdot_max": 0.04,
+    "abs_qddot_max": 0.15,
+    "abs_g_j2_min": 250.0
+  },
+  "preprocess": {
+    "tau_ff_lowpass_enabled": true,
+    "tau_ff_lowpass_alpha": 0.06
+  },
+  "geometry": {
+    "D": 0.70,
+    "k": 0.20
+  },
+  "initial_guess": {
+    "alpha": 1200.0,
+    "beta": 2.0,
+    "q2_offset": 0.0
+  },
+  "bounds": {
+    "beta_max_ratio_to_singularity": 0.90,
+    "q2_offset_max_abs": 0.20
+  },
+  "magnitude_constraint": {
+    "ratio_min": 0.55,
+    "ratio_max": 1.30,
+    "penalty_weight": 0.25
+  },
+  "prior_lambda": 0.001,
+  "optimizer": {
+    "max_nfev": 80,
+    "ftol": 1e-6,
+    "xtol": 1e-6,
+    "gtol": 1e-6,
+    "verbose": 1
+  },
+  "outputs": {
+    "identified_json": "params/identified_hwc_tau_ff.json",
+    "report_md": "reports/hwc_identification_tau_ff_report.md"
+  }
+}

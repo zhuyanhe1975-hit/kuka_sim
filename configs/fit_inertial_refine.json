@@ -1,0 +1,31 @@
+{
+  "python_env": "nerd_py310",
+  "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+  "xml_path": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_baseline_id.xml",
+  "fit_body_names": ["link1", "link2", "link3", "link4", "link5", "link6"],
+  "random_seed": 20260220,
+  "sample_size": 1000,
+  "weights": {
+    "static_abs_qdot_max": 0.04,
+    "static_abs_qddot_max": 0.15,
+    "static_weight": 2.0,
+    "dynamic_weight": 1.0
+  },
+  "bounds": {
+    "scale_min": 0.90,
+    "scale_max": 1.10,
+    "dcom_max": 0.01
+  },
+  "prior_lambda": 0.01,
+  "optimizer": {
+    "max_nfev": 50,
+    "ftol": 1e-6,
+    "xtol": 1e-6,
+    "gtol": 1e-6,
+    "verbose": 1
+  },
+  "outputs": {
+    "identified_json": "params/identified_inertial_refine.json",
+    "report_md": "reports/inertial_refine_report.md"
+  }
+}

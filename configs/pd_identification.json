@@ -1,0 +1,18 @@
+{
+  "python_env": "nerd_py310",
+  "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+  "split": {
+    "policy": "sorted_files_tail_as_test",
+    "num_test_files": 3
+  },
+  "model": {
+    "type": "pd",
+    "max_lag_samples": 3,
+    "ridge_lambda": 1e-6
+  },
+  "random_seed": 20260220,
+  "outputs": {
+    "json": "identified_pd.json",
+    "report_md": "reports/pd_identification_report.md"
+  }
+}

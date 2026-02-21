@@ -1,0 +1,14 @@
+{
+  "version": "preprocess_noobs_v1",
+  "enabled": true,
+  "fs_hz": 10.0,
+  "cutoff_hz": 2.0,
+  "order": 4,
+  "filter_q": false,
+  "filter_qdot": true,
+  "filter_tau_meas": true,
+  "qddot_from_filtered_qdot": true,
+  "outlier_clip_sigma": 6.0,
+  "repair_nan": true,
+  "min_time_step_s": 1e-6
+}

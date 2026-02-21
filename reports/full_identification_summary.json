@@ -1,0 +1,22 @@
+{
+  "pipeline": "full_identification_based_on_identified_xml",
+  "xml": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_identified.xml",
+  "outputs": {
+    "inertial_json": "params/identified_inertial_tau_ff.json",
+    "hwc_json": "params/identified_hwc_tau_ff.json",
+    "dynamics_json": "params/identified_params_t3_2.json",
+    "pd_json": "identified_pd.json"
+  },
+  "key_metrics": {
+    "inertial_rmse_before": 233.9086848323386,
+    "inertial_rmse_after": 196.71876041350723,
+    "hwc_rmse_before": 470.74886001358095,
+    "hwc_rmse_after": 443.7174760507368,
+    "hwc_ratio_median_after": 0.09805787009351416,
+    "dyn_rmse_before": 749.1877977472398,
+    "dyn_rmse_after": 714.289975171125,
+    "dyn_rmse_after_obs": 228.3603807188274,
+    "pd_avg_r2": 0.6077292893807199,
+    "pd_avg_nrmse": 0.5190472604387502
+  }
+}

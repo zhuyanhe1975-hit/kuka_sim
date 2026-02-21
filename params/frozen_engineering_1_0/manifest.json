@@ -1,0 +1,47 @@
+{
+  "name": "engineering_1_0_freeze",
+  "date": "2026-02-20",
+  "python_env": "nerd_py310",
+  "files": [
+    {
+      "path": "params/frozen_engineering_1_0/configs/fit_params_t3_2.json",
+      "size_bytes": 762,
+      "sha256": "87d7f899a2f23f8170a7125d1232a6db6c13843f1e29ead5bb29af19531a4a37"
+    },
+    {
+      "path": "params/frozen_engineering_1_0/configs/pd_identification.json",
+      "size_bytes": 464,
+      "sha256": "d45910c0546e643393a696c250fbbdcd4079305fcd3660f7c66b3faadd48af0a"
+    },
+    {
+      "path": "params/frozen_engineering_1_0/identified_params_t3_2.json",
+      "size_bytes": 2144,
+      "sha256": "f082075de5856193c549127e41c41b6801ac5a63a221ae7e8ba7976a10b79a0e"
+    },
+    {
+      "path": "params/frozen_engineering_1_0/identified_pd.json",
+      "size_bytes": 3797,
+      "sha256": "a39496f2325d4ce59cd6a75dc639cda915bfa1116da760831e589e4d274dbf13"
+    },
+    {
+      "path": "params/frozen_engineering_1_0/reports/engineering_1_0_metrics.json",
+      "size_bytes": 2537,
+      "sha256": "671fcec1d70fe1d3252c7e7a26d54bb3fa4abe466d12092b9cb9f5d9313aa9a1"
+    },
+    {
+      "path": "params/frozen_engineering_1_0/reports/engineering_1_0_metrics.md",
+      "size_bytes": 1189,
+      "sha256": "f73ce66738aa14d5f25cbe07791336de1b9a28b43ba492a25bbf16b4897d3656"
+    },
+    {
+      "path": "params/frozen_engineering_1_0/reports/t4_1_validation_report.json",
+      "size_bytes": 966,
+      "sha256": "e2d860f4744960b040a3778eb816cb24b44a13111416183919a332f983453a9f"
+    },
+    {
+      "path": "params/frozen_engineering_1_0/reports/t4_1_validation_report.md",
+      "size_bytes": 721,
+      "sha256": "bd2db9bfe937ac60fb3f2a22527bcfd252e33a1369747e155a7f16ada3212922"
+    }
+  ]
+}

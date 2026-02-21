@@ -1,0 +1,54 @@
+{
+  "python_env": "nerd_py310",
+  "seed": 20260221,
+  "data": {
+    "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+    "preprocess_config_path": "configs/preprocess_noobs.json",
+    "physics_param_snapshot": "params/identified_params_hwc_friction_focus_noobs.json",
+    "xml_path": "kr300_r2500_ultra_identified.xml",
+    "window_length": 16,
+    "stride": 2,
+    "valid_ratio": 0.1,
+    "valid_files": [
+      "recording_2021_12_15_21H_54M.mat",
+      "recording_2021_12_15_22H_10M.mat"
+    ],
+    "test_files": [
+      "recording_2021_12_15_22H_41M.mat",
+      "recording_2021_12_15_22H_50M.mat",
+      "recording_2021_12_15_22H_58M.mat"
+    ]
+  },
+  "model": {
+    "d_model": 128,
+    "n_head": 4,
+    "n_layer": 3,
+    "dropout": 0.2,
+    "max_len": 32
+  },
+  "train": {
+    "device": "cuda",
+    "batch_size": 256,
+    "lr": 0.0005,
+    "weight_decay": 0.0005,
+    "epochs": 30,
+    "early_stop_patience": 5,
+    "huber_delta": 1.0,
+    "grad_clip": 1.0,
+    "axis_weights": [1.0, 1.8, 1.8, 1.0, 1.0, 1.0],
+    "segment_weights": {
+      "static": 1.0,
+      "low_speed": 1.5,
+      "dynamic": 1.5,
+      "transition": 1.0
+    }
+  },
+  "safety": {
+    "residual_clip_nm": [15.0, 30.0, 30.0, 8.0, 8.0, 8.0]
+  },
+  "outputs": {
+    "model_path": "params/residual_transformer_noobs.pt",
+    "report_json": "reports/residual_train_noobs.json",
+    "report_md": "reports/residual_train_noobs.md"
+  }
+}

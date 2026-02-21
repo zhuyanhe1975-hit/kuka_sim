@@ -1,0 +1,34 @@
+{
+  "python_env": "nerd_py310",
+  "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+  "xml_path": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_identified.xml",
+  "random_seed": 20260220,
+  "sample_size": 3000,
+  "fit_target": "tau_meas_joint_side",
+  "target_weighting": {
+    "enabled": true,
+    "static_abs_qdot_max": 0.03,
+    "static_abs_qddot_max": 0.10,
+    "dynamic_abs_qddot_min": 1.00,
+    "static_weight": 2.5,
+    "dynamic_weight": 2.0,
+    "transition_weight": 1.0
+  },
+  "stages": {
+    "stage1_friction": {
+      "enabled": true,
+      "use_low_acc_filter": true,
+      "abs_qddot_max": 0.8,
+      "fit_tau_c": [true, true, true, true, true, true],
+      "fit_b_viscous": [true, true, true, true, true, true]
+    },
+    "stage2_reflected_inertia": {
+      "enabled": false,
+      "fit_motor_inertia": [false, false, false, false, false, false]
+    }
+  },
+  "outputs": {
+    "param_snapshot_json": "params/identified_params_hwc_friction_focus.json",
+    "report_md": "reports/param_fit_hwc_friction_focus_report.md"
+  }
+}

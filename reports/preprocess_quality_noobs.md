@@ -1,0 +1,71 @@
+# noobs 预处理质量报告
+
+- 预处理配置：`/home/yhzhu/Industrial Robot/kuka/configs/preprocess_noobs.json`
+- 配置哈希：`8a53f5b146b23ea2e63cc0cabee2592a01631f7cd9575a065acad3c2372b3e56`
+- 测试文件：recording_2021_12_15_22H_41M.mat, recording_2021_12_15_22H_50M.mat, recording_2021_12_15_22H_58M.mat
+- NaN/Inf 修复总数：0
+- 异常点裁剪总数：127
+- 异常样本占比：0.000039
+
+## qddot 噪声放大监控（RMS(qddot)/RMS(qdot)）
+- mean: 1.998513
+- p95: 6.084299
+- max: 6.373406
+
+## 每轴信号质量（RMS + 主峰频率）
+- qdot J1: RMS 0.203848->0.203842, peakHz 0.1430->0.1430
+- qdot J2: RMS 0.083867->0.083865, peakHz 0.1485->0.1485
+- qdot J3: RMS 0.197782->0.197779, peakHz 0.1210->0.1210
+- qdot J4: RMS 0.331547->0.331547, peakHz 0.1155->0.1155
+- qdot J5: RMS 0.239529->0.239529, peakHz 0.1485->0.1485
+- qdot J6: RMS 0.391261->0.391261, peakHz 0.1375->0.1375
+- tau_meas J1: RMS 2.819995->2.770619, peakHz 0.1430->0.1430
+- tau_meas J2: RMS 7.918231->7.912826, peakHz 0.0330->0.0330
+- tau_meas J3: RMS 10.678856->10.665205, peakHz 0.1210->0.1210
+- tau_meas J4: RMS 1.045055->1.044336, peakHz 0.1155->0.1155
+- tau_meas J5: RMS 2.183148->2.182746, peakHz 0.0165->0.0165
+- tau_meas J6: RMS 1.447392->1.446965, peakHz 0.1045->0.1045
+- qddot J1: RMS 0.479955->0.330037, peakHz 0.1430->0.1430
+- qddot J2: RMS 0.516967->0.505983, peakHz 0.1485->0.1485
+- qddot J3: RMS 0.457764->0.385671, peakHz 0.1210->0.1210
+- qddot J4: RMS 0.254986->0.249655, peakHz 0.1485->0.1485
+- qddot J5: RMS 0.194963->0.187787, peakHz 0.1485->0.1485
+- qddot J6: RMS 0.295386->0.287178, peakHz 0.1375->0.1375
+- qdot J1: RMS 0.199959->0.199953, peakHz 0.1265->0.1265
+- qdot J2: RMS 0.091126->0.091087, peakHz 0.1100->0.1100
+- qdot J3: RMS 0.141841->0.141840, peakHz 0.1265->0.1265
+- qdot J4: RMS 0.336108->0.336108, peakHz 0.1485->0.1485
+- qdot J5: RMS 0.259265->0.259265, peakHz 0.1485->0.1485
+- qdot J6: RMS 0.329350->0.329350, peakHz 0.1210->0.1210
+- tau_meas J1: RMS 2.769080->2.720451, peakHz 0.1265->0.1265
+- tau_meas J2: RMS 7.604077->7.596533, peakHz 0.0165->0.0165
+- tau_meas J3: RMS 10.310713->10.301307, peakHz 0.0330->0.0330
+- tau_meas J4: RMS 1.117248->1.116672, peakHz 0.0990->0.0990
+- tau_meas J5: RMS 1.782494->1.781981, peakHz 0.0935->0.0935
+- tau_meas J6: RMS 1.327645->1.327264, peakHz 0.1210->0.1210
+- qddot J1: RMS 0.475613->0.307839, peakHz 0.1265->0.1265
+- qddot J2: RMS 0.610708->0.580536, peakHz 0.1100->0.1100
+- qddot J3: RMS 0.310705->0.285579, peakHz 0.1485->0.1485
+- qddot J4: RMS 0.260923->0.256131, peakHz 0.1485->0.1485
+- qddot J5: RMS 0.201894->0.193927, peakHz 0.1485->0.1485
+- qddot J6: RMS 0.262337->0.253244, peakHz 0.1485->0.1485
+- qdot J1: RMS 0.197072->0.197067, peakHz 0.1375->0.1375
+- qdot J2: RMS 0.080958->0.080956, peakHz 0.1320->0.1320
+- qdot J3: RMS 0.192848->0.192845, peakHz 0.0990->0.0990
+- qdot J4: RMS 0.317844->0.317844, peakHz 0.1430->0.1430
+- qdot J5: RMS 0.204025->0.204025, peakHz 0.1100->0.1100
+- qdot J6: RMS 0.331609->0.331608, peakHz 0.1375->0.1375
+- tau_meas J1: RMS 2.745597->2.697698, peakHz 0.1375->0.1375
+- tau_meas J2: RMS 7.262004->7.256622, peakHz 0.0165->0.0165
+- tau_meas J3: RMS 10.521823->10.509025, peakHz 0.1485->0.1485
+- tau_meas J4: RMS 0.979370->0.978685, peakHz 0.0825->0.0825
+- tau_meas J5: RMS 2.070158->2.069785, peakHz 0.0330->0.0330
+- tau_meas J6: RMS 1.318692->1.318296, peakHz 0.1375->0.1375
+- qddot J1: RMS 0.458075->0.329491, peakHz 0.1375->0.1375
+- qddot J2: RMS 0.489276->0.479898, peakHz 0.1485->0.1485
+- qddot J3: RMS 0.449837->0.372335, peakHz 0.1485->0.1485
+- qddot J4: RMS 0.242389->0.237074, peakHz 0.1430->0.1430
+- qddot J5: RMS 0.168697->0.160902, peakHz 0.1430->0.1430
+- qddot J6: RMS 0.283484->0.275060, peakHz 0.1375->0.1375
+
+- 机器可读：`/home/yhzhu/Industrial Robot/kuka/reports/preprocess_quality_noobs.json`

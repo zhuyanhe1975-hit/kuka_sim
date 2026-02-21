@@ -1,0 +1,147 @@
+<mujoco model="kuka_kr300_r2500_ultra_with_hydraulic_loop">
+  <compiler angle="radian" meshdir="." autolimits="true" inertiafromgeom="false" />
+  <option gravity="0 0 -9.81" timestep="0.0002" integrator="implicitfast" iterations="200" />
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0.30 0.30 0.30" />
+    <rgba haze="0.15 0.25 0.35 1" />
+    <global azimuth="220" elevation="-10" />
+    <quality shadowsize="8192" />
+  </visual>
+  <default>
+    <geom contype="0" conaffinity="0" />
+    <joint damping="0" armature="0" frictionloss="0" />
+  </default>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072" />
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3" markrgb="0.8 0.8 0.8" width="300" height="300" />
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2" />
+    <material name="mat_paint_orange" rgba="1.000000 0.376471 0.000000 1" specular="0.90" shininess="0.92" reflectance="0.22" />
+    <material name="mat_metal_dark" rgba="0.298039 0.298039 0.298039 1" specular="0.95" shininess="0.96" reflectance="0.35" />
+    <material name="mat_metal_mid" rgba="0.498039 0.498039 0.498039 1" specular="0.98" shininess="0.97" reflectance="0.42" />
+    <material name="mat_metal_light" rgba="0.749020 0.749020 0.749020 1" specular="1.00" shininess="0.98" reflectance="0.50" />
+    <material name="mat_teal_anodized" rgba="0.368627 0.568627 0.619608 1" specular="0.82" shininess="0.88" reflectance="0.24" />
+    <material name="mat_gray_green" rgba="0.388235 0.400000 0.356863 1" specular="0.70" shininess="0.78" reflectance="0.18" />
+    <material name="mat_signal_red" rgba="1.000000 0.000000 0.000000 1" specular="0.86" shininess="0.90" reflectance="0.20" />
+    <mesh name="mesh_base" file="KUKA-KR-300-R2500-ultra-base.stl" />
+    <mesh name="mesh_1" file="KUKA-KR-300-R2500-ultra-1.stl" />
+    <mesh name="mesh_2" file="KUKA-KR-300-R2500-ultra-2.stl" />
+    <mesh name="mesh_3" file="KUKA-KR-300-R2500-ultra-3.stl" />
+    <mesh name="mesh_4" file="KUKA-KR-300-R2500-ultra-4.stl" />
+    <mesh name="mesh_5" file="KUKA-KR-300-R2500-ultra-5.stl" />
+    <mesh name="mesh_6" file="KUKA-KR-300-R2500-ultra-6.stl" />
+    <mesh name="mesh_7" file="KUKA-KR-300-R2500-ultra-7.stl" />
+    <mesh name="mesh_8" file="KUKA-KR-300-R2500-ultra-8.stl" />
+    <mesh name="vmesh_base" file="obj/0.obj" />
+    <mesh name="cmesh_0" file="obj/0.obj" />
+    <mesh name="vmesh_0_0" file="obj/0_0.obj" />
+    <mesh name="vmesh_0_1" file="obj/0_1.obj" />
+    <mesh name="vmesh_0_2" file="obj/0_2.obj" />
+    <mesh name="vmesh_0_3" file="obj/0_3.obj" />
+    <mesh name="vmesh_0_4" file="obj/0_4.obj" />
+    <mesh name="vmesh_1" file="obj/1.obj" />
+    <mesh name="cmesh_1" file="obj/1.obj" />
+    <mesh name="vmesh_1_0" file="obj/1_0.obj" />
+    <mesh name="vmesh_1_1" file="obj/1_1.obj" />
+    <mesh name="vmesh_1_2" file="obj/1_2.obj" />
+    <mesh name="vmesh_2" file="obj/2.obj" />
+    <mesh name="cmesh_2" file="obj/2.obj" />
+    <mesh name="vmesh_2_0" file="obj/2_0.obj" />
+    <mesh name="vmesh_2_1" file="obj/2_1.obj" />
+    <mesh name="vmesh_2_2" file="obj/2_2.obj" />
+    <mesh name="vmesh_3" file="obj/3.obj" />
+    <mesh name="cmesh_3" file="obj/3.obj" />
+    <mesh name="vmesh_3_0" file="obj/3_0.obj" />
+    <mesh name="vmesh_3_1" file="obj/3_1.obj" />
+    <mesh name="vmesh_3_2" file="obj/3_2.obj" />
+    <mesh name="vmesh_4" file="obj/4.obj" />
+    <mesh name="vmesh_5" file="obj/5.obj" />
+    <mesh name="cmesh_5" file="obj/5.obj" />
+    <mesh name="vmesh_5_0" file="obj/5_0.obj" />
+    <mesh name="vmesh_5_1" file="obj/5_1.obj" />
+    <mesh name="vmesh_5_2" file="obj/5_2.obj" />
+    <mesh name="vmesh_6" file="obj/6.obj" />
+    <mesh name="cmesh_6" file="obj/6.obj" />
+    <mesh name="vmesh_6_0" file="obj/6_0.obj" inertia="shell" />
+    <mesh name="vmesh_6_1" file="obj/6_1.obj" inertia="shell" />
+    <mesh name="vmesh_6_2" file="obj/6_2.obj" inertia="shell" />
+    <mesh name="vmesh_6_3" file="obj/6_3.obj" inertia="shell" />
+    <mesh name="vmesh_7" file="obj/7.obj" />
+    <mesh name="vmesh_8" file="obj/8.obj" />
+  </asset>
+  <worldbody>
+    <light name="key_light" pos="3 0 4" dir="-1 0 -1" directional="true" diffuse="0.9 0.9 0.9" specular="0.85 0.85 0.85" />
+    <light name="fill_light" pos="-2 2 3" dir="0 -0.3 -1" directional="true" diffuse="0.35 0.35 0.4" specular="0.30 0.30 0.35" />
+    <geom name="floor" size="0 0 0.05" type="plane" material="groundplane" />
+    <body name="base_link" pos="0 0 0" quat="1 0 0 0">
+      <inertial pos="-0.104506557664 0.00301961460594 0.132756648998" mass="325.78515531" diaginertia="33.7786973889 21.2315338264 16.0519550558" quat="0.0233946047436 0.756809264664 -0.0220716206061 0.652843988217" /><geom type="mesh" mesh="cmesh_0" contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+      <geom type="mesh" mesh="vmesh_0_0" mass="0" contype="0" conaffinity="0" group="1" material="mat_gray_green" />
+      <geom type="mesh" mesh="vmesh_0_1" mass="0" contype="0" conaffinity="0" group="1" material="mat_metal_dark" />
+      <geom type="mesh" mesh="vmesh_0_2" mass="0" contype="0" conaffinity="0" group="1" material="mat_teal_anodized" />
+      <geom type="mesh" mesh="vmesh_0_3" mass="0" contype="0" conaffinity="0" group="1" material="mat_metal_light" />
+      <geom type="mesh" mesh="vmesh_0_4" mass="0" contype="0" conaffinity="0" group="1" material="mat_metal_mid" />
+      <body name="link1" pos="0 0 0.705">
+        <inertial pos="0.0159511920763 0.0259537403466 -0.169074926656" mass="357.647473979" diaginertia="26.1730204199 21.7525017577 9.47313150299" quat="0.532892089059 0.36044061092 0.50416684891 0.576128784108" /><joint name="joint1" type="hinge" axis="0 0 1" range="-3.22885912 3.22885912" damping="694.810675212" frictionloss="166.762894825" armature="0" />
+        <geom type="mesh" mesh="cmesh_1" pos="-0 -0 -0.705" quat="1 -0 0 -0" contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+        <geom type="mesh" mesh="vmesh_1_0" mass="0" pos="-0 -0 -0.705" quat="1 -0 0 -0" contype="0" conaffinity="0" group="1" material="mat_paint_orange" />
+        <geom type="mesh" mesh="vmesh_1_1" mass="0" pos="-0 -0 -0.705" quat="1 -0 0 -0" contype="0" conaffinity="0" group="1" material="mat_metal_dark" />
+        <geom type="mesh" mesh="vmesh_1_2" mass="0" pos="-0 -0 -0.705" quat="1 -0 0 -0" contype="0" conaffinity="0" group="1" material="mat_metal_mid" />
+        <body name="balancer_cylinder" pos="-0.446956 -0.244 -0.069725">
+          <inertial pos="0 0 0" mass="0.05" diaginertia="1e-4 1e-4 1e-4" />
+          <joint name="balancer_base_hinge" type="hinge" axis="0 1 0" range="-1.57079633 1.57079633" />
+          <geom type="mesh" mesh="vmesh_7" pos="0.446956 0.244 -0.635275" material="mat_metal_dark" />
+          <body name="balancer_rod" pos="0.596956 0.004 0.069725">
+            <inertial pos="0 0 0" mass="0.02" diaginertia="5e-5 5e-5 5e-5" />
+            <joint name="balancer_slide" type="slide" axis="0.993245 0.006655 0.116008" range="0 0.6" />
+            <geom type="mesh" mesh="vmesh_8" pos="-0.15 0.24 -0.705" material="mat_metal_dark" />
+            <site name="rod_pin" pos="0 0 0" size="0.01" />
+          </body>
+        </body>
+        <body name="link2" pos="0.35 0 0.0">
+          <inertial pos="0.00275098261278 -0.213671203366 0.406334189414" mass="196.621612994" diaginertia="30.4141817294 30.2472122423 3.15525062989" quat="0.946541215958 0.0643021591169 0.0191860711535 -0.315526311896" /><joint name="joint2" type="hinge" axis="0 1 0" range="-0.872664626 1.48352986" damping="783.632426025" frictionloss="228.296535669" armature="0" />
+          <geom type="mesh" mesh="cmesh_2" pos="-0.35 0 -0.705 " contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+          <geom type="mesh" mesh="vmesh_2_0" mass="0" pos="-0.35 0 -0.705 " contype="0" conaffinity="0" group="1" material="mat_paint_orange" />
+          <geom type="mesh" mesh="vmesh_2_1" mass="0" pos="-0.35 0 -0.705 " contype="0" conaffinity="0" group="1" material="mat_metal_dark" />
+          <geom type="mesh" mesh="vmesh_2_2" mass="0" pos="-0.35 0 -0.705 " contype="0" conaffinity="0" group="1" material="mat_metal_mid" />
+            <site name="arm_pin" pos="-0.2 -0.24 0" size="0.01" />
+            <body name="link3" pos="0 0 1.15" quat="1 0 -0 -0">
+            <inertial pos="0.12164791825 0.00594508308013 -0.0200207977342" mass="177.447751729" diaginertia="15.4704560177 15.0104025722 2.43091544885" quat="-0.000633743357454 0.714900316517 -0.0236726159797 0.698825259322" /><joint name="joint3" type="hinge" axis="0 1 0" range="-3.66519143 1.13446401" damping="405.105928731" frictionloss="207.911640421" armature="0" />
+            <geom type="mesh" mesh="cmesh_3" pos="-0.35 0 -1.855" contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+            <geom type="mesh" mesh="vmesh_3_0" mass="0" pos="-0.35 0 -1.855" contype="0" conaffinity="0" group="1" material="mat_paint_orange" />
+            <geom type="mesh" mesh="vmesh_3_1" mass="0" pos="-0.35 0 -1.855" contype="0" conaffinity="0" group="1" material="mat_metal_mid" />
+            <geom type="mesh" mesh="vmesh_3_2" mass="0" pos="-0.35 0 -1.855" contype="0" conaffinity="0" group="1" material="mat_metal_dark" />
+            <body name="link4" pos="1 0 -0.041">
+              <inertial pos="-0.142243214115 0.00199097451775 2.85191496641e-07" mass="9.15369560466" diaginertia="0.0944088020409 0.093144543012 0.0262865680599" quat="0.489547524203 0.489694501817 0.510097338642 0.510238396778" /><joint name="joint4" type="hinge" axis="1 0 0" range="-6.10865238 6.10865238" damping="42.2147042228" frictionloss="58.7563242105" armature="0" />
+              <geom type="mesh" mesh="vmesh_4" pos="-1.35 0 -1.814" material="mat_paint_orange" />
+              <body name="link5" pos="0 0 0">
+                <inertial pos="0.0537117049345 0.0197929548309 -6.47780729748e-05" mass="33.7489938448" diaginertia="0.432788741005 0.335290885822 0.241664423457" quat="0.306133714776 0.637910148072 -0.305062962914 0.637408330917" /><joint name="joint5" type="hinge" axis="0 1 0" range="-2.13802833 2.13802833" damping="85.2495322418" frictionloss="65.0925824483" armature="0" />
+                <geom type="mesh" mesh="cmesh_5" pos="-1.35 0 -1.814" contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+                <geom type="mesh" mesh="vmesh_5_0" mass="0" pos="-1.35 0 -1.814" contype="0" conaffinity="0" group="1" material="mat_paint_orange" />
+                <geom type="mesh" mesh="vmesh_5_1" mass="0" pos="-1.35 0 -1.814" contype="0" conaffinity="0" group="1" material="mat_metal_dark" />
+                <geom type="mesh" mesh="vmesh_5_2" mass="0" pos="-1.35 0 -1.814" contype="0" conaffinity="0" group="1" material="mat_metal_light" />
+                <body name="link6" pos="0 0 0">
+                  <inertial pos="0.223476701938 -3.64573417087e-06 -1.9404997853e-07" mass="2.1528868639" diaginertia="0.00949382264582 0.00493864625348 0.00493787431416" quat="0.999744548634 0.0226017077482 -3.79929390328e-07 -1.68054706785e-05" /><joint name="joint6" type="hinge" axis="1 0 0" range="-6.10865238 6.10865238" damping="116.621785618" frictionloss="54.685349135" armature="0" />
+                  <geom type="mesh" mesh="cmesh_6" pos="-1.35 0 -1.814" contype="1" conaffinity="1" group="3" rgba="0 0 0 0" />
+                  <geom type="mesh" mesh="vmesh_6_0" mass="0" pos="-1.35 0 -1.814" contype="0" conaffinity="0" group="1" material="mat_signal_red" />
+                  <geom type="mesh" mesh="vmesh_6_1" mass="0" pos="-1.35 0 -1.814" contype="0" conaffinity="0" group="1" material="mat_metal_dark" />
+                  <geom type="mesh" mesh="vmesh_6_2" mass="0" pos="-1.35 0 -1.814" contype="0" conaffinity="0" group="1" material="mat_metal_mid" />
+                  <geom type="mesh" mesh="vmesh_6_3" mass="0" pos="-1.35 0 -1.814" contype="0" conaffinity="0" group="1" material="mat_metal_light" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <connect name="balancer_loop_close" site1="rod_pin" site2="arm_pin" solref="0.03 1" solimp="0.95 0.99 0.001" />
+  </equality>
+  <actuator>
+    <motor name="tau_joint1" joint="joint1" gear="1" ctrllimited="true" ctrlrange="-1500 1500" forcelimited="true" forcerange="-1500 1500" />
+    <motor name="tau_joint2" joint="joint2" gear="1" ctrllimited="true" ctrlrange="-1500 1500" forcelimited="true" forcerange="-1500 1500" />
+    <motor name="tau_joint3" joint="joint3" gear="1" ctrllimited="true" ctrlrange="-1500 1500" forcelimited="true" forcerange="-1500 1500" />
+    <motor name="tau_joint4" joint="joint4" gear="1" ctrllimited="true" ctrlrange="-500 500" forcelimited="true" forcerange="-500 500" />
+    <motor name="tau_joint5" joint="joint5" gear="1" ctrllimited="true" ctrlrange="-500 500" forcelimited="true" forcerange="-500 500" />
+    <motor name="tau_joint6" joint="joint6" gear="1" ctrllimited="true" ctrlrange="-500 500" forcelimited="true" forcerange="-500 500" />
+  </actuator>
+<custom><numeric name="hwc_alpha_equiv" data="13498.48708927249" /><numeric name="hwc_beta_equiv" data="3.3337722902894127" /><numeric name="hwc_q2_offset_rad" data="0.19313236612289925" /><numeric name="hwc_geom_D_m" data="0.7" /><numeric name="hwc_geom_k_m" data="0.2" /><numeric name="hwc_geom_l_m" data="0.49999999999999994" /><numeric name="fric_tau_c" data="166.762894825 228.296535669 207.911640421 58.7563242105 65.0925824483 54.685349135" /><numeric name="fric_b_viscous" data="694.810675212 783.632426025 405.105928731 42.2147042228 85.2495322418 116.621785618" /><numeric name="fric_sign_smooth" data="80 80 80 100 100 100" /><numeric name="fric_tau_static" data="10 12 11 3.5 3 2.5" /><numeric name="fric_v_stribeck" data="0.08 0.08 0.08 0.12 0.12 0.12" /></custom></mujoco>

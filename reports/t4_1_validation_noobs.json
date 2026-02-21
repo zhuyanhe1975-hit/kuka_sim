@@ -1,0 +1,33 @@
+{
+  "suite": "T4.1_validation",
+  "python_env": "nerd_py310",
+  "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+  "param_snapshot": "/home/yhzhu/Industrial Robot/kuka/params/identified_params_t3_2_noobs.json",
+  "seed": 20260220,
+  "checks": {
+    "inverse_torque_validation": {
+      "rmse_motor_side_nm": 6.699455543202146,
+      "nrmse_motor_side": 1.4371761278401611,
+      "num_samples": 500,
+      "status": "PASS",
+      "note": "This check reports fit quality, not a strict threshold gate in T4.1."
+    },
+    "zero_velocity_gravity_test": {
+      "max_abs_err_nm": 0.0,
+      "tolerance": 1e-06,
+      "status": "PASS"
+    },
+    "energy_consistency_test": {
+      "mean_abs_err": 71.06593441277158,
+      "p95_abs_err": 193.1363123209145,
+      "status": "PASS",
+      "note": "Numeric consistency proxy in sampled points."
+    },
+    "mass_matrix_symmetry_test": {
+      "max_abs_err": 0.0,
+      "tolerance": 1e-06,
+      "status": "PASS"
+    }
+  },
+  "overall_status": "PASS"
+}

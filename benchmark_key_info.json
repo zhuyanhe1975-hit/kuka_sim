@@ -1,0 +1,108 @@
+{
+  "source": {
+    "pdf_path": "/home/yhzhu/Industrial Robot/kuka/Robot_Identification_Benchmark_Description.pdf",
+    "title": "Dataset and Baseline for an Industrial Robot Identification Benchmark",
+    "version": "2.0",
+    "date": "2023-04-09"
+  },
+  "robot": {
+    "model": "KUKA KR300 R2500 ultra SE",
+    "dof": 6,
+    "states": 12,
+    "payload_kg": 300,
+    "weight_kg": 1120,
+    "reach_mm": 2500
+  },
+  "dataset_design": {
+    "num_trajectories_total": 36,
+    "repeat_per_trajectory": 2,
+    "single_trajectory_duration_s": 60.6,
+    "total_duration_min_approx": 73,
+    "train_duration_min_approx": 67,
+    "test_duration_min_approx": 6,
+    "all_trajectories_start_end_homing": true,
+    "high_freq_reference_dt_s": 0.004,
+    "low_freq_benchmark_dt_s": 0.1
+  },
+  "identification_files": {
+    "forward_file": "forward_identification_without_raw_data.mat",
+    "inverse_file": "inverse_identification_without_raw_data.mat",
+    "inverse_shapes": {
+      "u_train": [18, 39988],
+      "y_train": [6, 39988],
+      "u_test": [18, 3636],
+      "y_test": [6, 3636],
+      "time_train": [1, 39988],
+      "time_test": [1, 3636]
+    },
+    "inverse_signal_meaning": {
+      "u": "[q, qd, qdd] for 6 joints (deg, deg/s, deg/s^2)",
+      "y": "motor torque tau for 6 joints (Nm)"
+    },
+    "forward_signal_meaning": {
+      "u": "motor torque tau for 6 joints (Nm)",
+      "y": "joint position q for 6 joints (deg)"
+    }
+  },
+  "raw_data_channels_example": {
+    "fields": [
+      "recording_ok",
+      "q_mot_meas",
+      "q_se_meas",
+      "qd_mot_meas",
+      "qd_se_meas",
+      "tau_meas",
+      "tau_fb_meas",
+      "q_ref",
+      "qd_ref",
+      "tau_ref_ff",
+      "time"
+    ],
+    "note": "for main axes 1-3, link-side secondary encoder is preferred; hand axes use motor signals"
+  },
+  "post_processing_from_pdf_and_scripts": {
+    "lowpass_filter": {
+      "type": "IIR low-pass",
+      "order": 4,
+      "passband_frequency_hz": 2,
+      "passband_ripple_db": 0.2,
+      "sample_rate_hz": 250
+    },
+    "downsample_factor": 25,
+    "dt_before_s": 0.004,
+    "dt_after_s": 0.1,
+    "torque_note": "measured motor winding current converted to motor torque via torque constant; includes feedforward+feedback"
+  },
+  "controller_design": {
+    "architecture": "feedforward + feedback cascade",
+    "equation_13": "tau_M(q, qd) = tau_FF + P*(q_R - q) + D*(qd_R - qd)",
+    "gains": "P and D are diagonal matrices",
+    "sensor_convention": {
+      "main_axes_1_to_3": "link-side secondary encoder used when available",
+      "hand_axes_4_to_6": "motor sensor used"
+    },
+    "approx_relation_used_in_paper": "q ≈ U*Theta"
+  },
+  "control_timing_from_appendix_c": {
+    "position_feedback_control_period_s": 0.0008,
+    "velocity_feedback_control_period_s": 0.0002,
+    "motor_current_feedback_control_period_s": 0.00005,
+    "measurement_handling_period_s": 0.004,
+    "state_machine_period_s": 0.004
+  },
+  "nonlinear_effects_highlighted": [
+    "backlash on all joints",
+    "pose-dependent inertia and gravity",
+    "centripetal/coriolis effects",
+    "hydraulic counterbalance torque on joint 2",
+    "nonlinear friction including low-velocity/standstill challenges",
+    "temperature-dependent friction drift"
+  ],
+  "mujoco_mapping_for_next_steps": {
+    "first_step_done": "cascade PID closed-loop skeleton (outer position loop + inner velocity loop)",
+    "next_step": "fit damping/frictionloss/armature/inertial terms against inverse dataset torque",
+    "unit_conversion_required": "deg->rad for q/qd/qdd before fitting",
+    "environment": "conda nerd_py310 for python+mujoco"
+  },
+  "last_updated": "2026-02-14"
+}

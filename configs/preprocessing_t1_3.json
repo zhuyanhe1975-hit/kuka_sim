@@ -1,0 +1,24 @@
+{
+  "python_env": "nerd_py310",
+  "raw_data": {
+    "path": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+    "recording_glob": "recording_*.mat",
+    "expected_dt_seconds": 0.004
+  },
+  "alignment": {
+    "inverse_time_shift_seconds": 0.004
+  },
+  "benchmark_without_raw": {
+    "forward_mat": "data/without_raw/forward_identification_without_raw_data.mat",
+    "inverse_mat": "data/without_raw/inverse_identification_without_raw_data.mat",
+    "expected_counts": {
+      "train_steps": 39988,
+      "test_steps": 3636
+    }
+  },
+  "split_policy": {
+    "mode": "benchmark_provided_fixed_split",
+    "note": "训练/测试切分按官方 without_raw .mat 文件固定，不在本阶段重切分。"
+  },
+  "output_report": "reports/t1_3_alignment_report.md"
+}

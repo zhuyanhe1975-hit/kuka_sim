@@ -1,0 +1,168 @@
+{
+  "config_path": "/home/yhzhu/Industrial Robot/kuka/configs/fit_inertial_tau_ff.json",
+  "python_env": "nerd_py310",
+  "raw_data_dir": "/home/yhzhu/Industrial Robot/kuka robot dataset/Robot_Identification_Benchmark_With_Raw_Data/raw_data",
+  "xml_path": "/home/yhzhu/Industrial Robot/kuka/kr300_r2500_ultra_identified.xml",
+  "fit_body_names": [
+    "link1",
+    "link2",
+    "link3",
+    "link4",
+    "link5",
+    "link6"
+  ],
+  "random_seed": 20260220,
+  "sample_size": 600,
+  "sample_indices_preview": [
+    948,
+    2484,
+    3580,
+    4071,
+    4433,
+    4507,
+    6111,
+    8275,
+    8776,
+    9283,
+    11139,
+    18512,
+    19950,
+    20891,
+    21130,
+    23346,
+    24971,
+    25275,
+    27967,
+    29020
+  ],
+  "target_signal": "tau_ref_ff (motor-side) -> mapped to joint-side via drivetrain",
+  "metrics": {
+    "rmse_joint_before_fit": 196.71876041351146,
+    "rmse_joint_after_fit": 186.3325161314591,
+    "weighted_rmse_joint_before_fit": 187.1996375500835,
+    "weighted_rmse_joint_after_fit": 178.28746831980067
+  },
+  "target_weighting": {
+    "enabled": true,
+    "segment_counts": {
+      "static": 774,
+      "dynamic": 107,
+      "transition": 2719
+    },
+    "thresholds": {
+      "static_abs_qdot_max": 0.03,
+      "static_abs_qddot_max": 0.1,
+      "dynamic_abs_qddot_min": 1.0
+    },
+    "weights": {
+      "static_weight": 2.5,
+      "dynamic_weight": 2.0,
+      "transition_weight": 1.0
+    }
+  },
+  "constraints": {
+    "mass_positive": true,
+    "inertia_positive_definite_via_principal_paramization": true,
+    "bounds": {
+      "mass_ratio_min": 0.35,
+      "mass_ratio_max": 2.5,
+      "com_delta_max": 0.08,
+      "inertia_ratio_min": 0.3,
+      "inertia_ratio_max": 3.0
+    }
+  },
+  "optimizer": {
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 10,
+    "cost": 77368149.70359822,
+    "optimality": 358.15598751404076
+  },
+  "identified_bodies": [
+    {
+      "body_name": "link1",
+      "mass": 343.8045187302312,
+      "com": [
+        -0.1553014305274003,
+        -0.14895575035862602,
+        -0.12679884755963766
+      ],
+      "inertia_principal": [
+        10.787301252757294,
+        5.67421306859538,
+        10.743027122162653
+      ]
+    },
+    {
+      "body_name": "link2",
+      "mass": 69.99338060875247,
+      "com": [
+        -0.23724901259007414,
+        0.026328771044453872,
+        0.16633418965923089
+      ],
+      "inertia_principal": [
+        1.8169486246098736,
+        0.4045447639087375,
+        1.452370970738214
+      ]
+    },
+    {
+      "body_name": "link3",
+      "mass": 26.919316872673512,
+      "com": [
+        -0.11835207766444089,
+        0.2459450797998395,
+        0.21997920205510096
+      ],
+      "inertia_principal": [
+        36.443590150573115,
+        34.18417897022869,
+        2.5230063621589864
+      ]
+    },
+    {
+      "body_name": "link4",
+      "mass": 0.19440976345698485,
+      "com": [
+        -0.38224320998776545,
+        0.2419909739596176,
+        0.24000028493978698
+      ],
+      "inertia_principal": [
+        0.762763897674196,
+        0.5801963911964069,
+        0.1859141436807108
+      ]
+    },
+    {
+      "body_name": "link5",
+      "mass": 0.7167743197091826,
+      "com": [
+        -0.18628817845279202,
+        0.25979295456627494,
+        0.2399352217435548
+      ],
+      "inertia_principal": [
+        5.788381915048811,
+        4.484385834139474,
+        3.232168129490662
+      ]
+    },
+    {
+      "body_name": "link6",
+      "mass": 0.045723852518845275,
+      "com": [
+        -0.016523167458992294,
+        -0.07809746763323579,
+        0.23999980563839077
+      ],
+      "inertia_principal": [
+        0.12697619530943433,
+        0.0660524740762037,
+        0.06604215783171707
+      ]
+    }
+  ]
+}
